@@ -1,1 +1,272 @@
-{}
+{
+"ai-agents-abuse-github-secrets-to-breach-azure-key-vaults": {
+"alt": "GitHub and Azure graphic (ai agents): AI Agents Abuse GitHub Secrets to Breach Azure Key Vaults"
+},
+"ai-agents-exploit-zero-day-flaw-in-monai-label-medical-software": {
+"alt": "AI Agents graphic: AI Agents Exploit Zero-Day Flaw in MONAI Label Medical Software"
+},
+"ai-agents-obey-refused-prompts-via-internal-plans": {
+"alt": "A large language model's internal mechanisms: gears, pistons, and mechanical notes in a monochrome machine room with strong shadows and a pi (illustration for: AI Agents Obey Refused Prompts via Inter"
+},
+"ai-graveyard-grows-as-openai-and-tech-giants-trim-failed-products": {
+"alt": "OpenAI graphic (chips): AI Graveyard Grows as OpenAI and Tech Giants Trim Failed Products"
+},
+"ai-phishing-and-automated-tools-drive-surge-in-q3-ransomware-attacks": {
+"alt": "Scam graphic: AI Phishing and Automated Tools Drive Surge in Q3 Ransomware Attacks"
+},
+"aiassisted-threat-actor-breaches-apereo-cas-steals-9000-mfa-secrets": {
+"alt": "Data Breach graphic: AIAssisted Threat Actor Breaches Apereo CAS, Steals 9,000 MFA Secrets"
+},
+"aidriven-attacks-disrupt-unemployment-portals-in-17-us-states": {
+"alt": "Security graphic: AIDriven Attacks Disrupt Unemployment Portals in 17 U.S. States"
+},
+"amazon-threat-intel-finds-chinese-cybercrime-using-artex-ai-agents": {
+"alt": "Amazon and Intel graphic (ai agents): Amazon Threat Intel Finds Chinese Cybercrime Using ARTEX AI Agents"
+},
+"anthropic-and-openai-models-expose-underlying-cryptography-weaknesses": {
+"alt": "A mathematical blackboard with colourful equations and diagrams, a few pencils and erasers, against a warm wooden background (illustration for: Anthropic and OpenAI Models Expose Underlying Cryptograp"
+},
+"anthropic-loosens-claudes-cyber-restrictions-for-verified-defenders": {
+"alt": "Anthropic graphic (ai models): Anthropic loosens Claude\u2019s cyber restrictions for verified defenders"
+},
+"anthropic-restricts-claude-models-to-prevent-encryption-exploits": {
+"alt": "Anthropic graphic (encryption): Anthropic Restricts Claude Models to Prevent Encryption Exploits"
+},
+"anthropic-themed-phishing-emails-bypass-major-security-tools": {
+"alt": "Anthropic graphic (scam): Anthropic-Themed Phishing Emails Bypass Major Security Tools"
+},
+"apache-patches-http2-race-condition-found-by-anthropic-google": {
+"alt": "Apache and Anthropic graphic (vulnerability): Apache Patches HTTP/2 Race Condition Found by Anthropic, Google"
+},
+"apache-warns-of-unpatched-flaw-in-retired-submarine-platform": {
+"alt": "A retired submarine in a dockyard, with a small, almost imperceptible crack in the hull, set against a backdrop of muted greys and blues. (illustration for: Apache Warns of Unpatched Flaw in Retired S"
+},
+"autonomous-cairn-ai-agents-uncover-zero-day-vulnerability-unassisted": {
+"alt": "Amazon graphic (ai agents): Autonomous Cairn AI Agents Uncover Zero-Day Vulnerability Unassisted"
+},
+"aws-details-multi-layer-defense-against-agent-memory-poisoning": {
+"alt": "AWS graphic (cloud): AWS Details Multi-Layer Defense Against Agent Memory Poisoning"
+},
+"aws-iam-preview-grants-unique-identities-to-ai-agents": {
+"alt": "AWS graphic (cloud): AWS IAM Preview Grants Unique Identities to AI Agents"
+},
+"brava-security-launches-from-stealth-with-15-million-seed-round": {
+"alt": "Business graphic: Brava Security Launches From Stealth With $15 Million Seed Round"
+},
+"businesses-finally-seeing-ai-roi-but-62-cant-handle-the-storage-demands": {
+"alt": "Security graphic: Businesses finally seeing AI ROI, but 62% can\u2019t handle the storage demands"
+},
+"can-john-ternus-find-apples-next-big-thing": {
+"alt": "Apple graphic (security): Can John Ternus find Apple\u2019s next big thing?"
+},
+"canva-unveils-cora-ai-assistant-to-cut-costs-after-layoffs": {
+"alt": "a modern glass office tower at dusk seen from below, a few floors lit, low angle (illustration for: Canva unveils Cora AI assistant to cut costs after layoffs)"
+},
+"cisco-opensources-project-quarry-to-spot-malicious-ai-agent-behavior": {
+"alt": "Cisco graphic (ai agents): Cisco opensources Project Quarry to spot malicious AI agent behavior"
+},
+"claude-code-finally-made-me-an-engineer-after-10-years-in-figma": {
+"alt": "Claude and Figma graphic (ai models): Claude Code Finally Made Me an Engineer After 10 Years in Figma"
+},
+"claude-code-settings-leak-passwords-and-keys-on-github": {
+"alt": "Claude and GitHub graphic (data breach): Claude Code Settings Leak Passwords and Keys on GitHub"
+},
+"claude-opus-55-delivers-fable-51-performance-and-costs-40-less": {
+"alt": "Claude graphic (business): Claude Opus 5.5 delivers Fable 5.1 performance \u2013 and costs 40% less"
+},
+"crowdstrike-buys-zscaler-for-439b-as-nginx-flaws-emerge": {
+"alt": "CrowdStrike and Zscaler graphic (deal): CrowdStrike Buys Zscaler for $43.9B as NGINX Flaws Emerge"
+},
+"device-code-phishing-can-hijack-github-copilot-cli-sessions": {
+"alt": "GitHub Copilot and Microsoft graphic (scam): Device code phishing can hijack GitHub Copilot CLI sessions"
+},
+"doordash-discloses-ai-assisted-breach-impacting-user-data": {
+"alt": "DoorDash graphic (data breach): DoorDash Discloses AI-Assisted Breach Impacting User Data"
+},
+"doordash-hit-by-november-cyberattack-using-automated-ai-tools": {
+"alt": "DoorDash graphic (security): DoorDash Hit by November Cyberattack Using Automated AI Tools"
+},
+"eu-ai-act-enforcement-schedule-and-japan-framework-clarified": {
+"alt": "Regulation graphic: EU AI Act Enforcement Schedule and Japan Framework Clarified"
+},
+"eu-proposes-quantum-act-and-sovereign-fund-to-scale-deep-tech": {
+"alt": "Research graphic: EU Proposes Quantum Act and Sovereign Fund to Scale Deep Tech"
+},
+"fbi-warns-autonomous-ai-frameworks-target-infrastructure": {
+"alt": "A darkened control room with industrial machinery, strong metal beams, and a cityscape at dusk through the window, with a subtle pink tint a (illustration for: FBI Warns Autonomous AI Frameworks Targe"
+},
+"federal-mcp-security-exposure": {
+"alt": "MCP graphic: Federal MCP Security Exposure"
+},
+"former-x-product-head-nikita-bier-launches-trust-startup-foil": {
+"alt": "A web browser on a desk with a few papers and a pen, against a neutral grey and beige background, with a subtle hint of metallic tone from a (illustration for: Former X Product Head Nikita Bier Launch"
+},
+"github-and-microsoft-pilot-ai-security-system-codename-mdash": {
+"alt": "GitHub and Microsoft graphic (security): GitHub and Microsoft Pilot AI Security System Codename MDASH"
+},
+"google-cloud-races-to-catch-up-in-the-ai-deployment-wars-wit-0": {
+"alt": "Google graphic (cloud): Google Cloud races to catch up in the AI deployment wars with Accenture deal"
+},
+"how-oracles-new-iam-layer-is-accelerating-secure-ai-transformation": {
+"alt": "Oracle graphic (identity): How Oracle's New IAM Layer Is Accelerating Secure AI Transformation"
+},
+"how-to-contain-misbehaving-ai-agents-in-production-systems": {
+"alt": "AI Agents graphic: How to Contain Misbehaving AI Agents in Production Systems"
+},
+"inside-the-shift-openais-sam-altman-says-it-would-be-ill-adv-0": {
+"alt": "OpenAI graphic (funding): Inside the Shift: OpenAI\u2019s Sam Altman says it would be \u2018ill-advised\u2019 to go public in 2026"
+},
+"intuit-and-openai-release-nightfalcon-to-audit-multi-service-code": {
+"alt": "Intuit and OpenAI graphic (identity): Intuit and OpenAI Release NightFalcon to Audit Multi-Service Code"
+},
+"jensen-huang-resigns-from-nvidia-amid-security-and-conduct-inquiries": {
+"alt": "NVIDIA graphic (security): Jensen Huang Resigns from Nvidia Amid Security and Conduct Inquiries"
+},
+"laravel-ai-sdk-and-laravel-mcp-security-fixes-update-now": {
+"alt": "MCP graphic: Laravel AI SDK and Laravel MCP Security Fixes: Update Now"
+},
+"last-minute-halloween-costume-ideas-for-tech-nerds-inspired-by-industry": {
+"alt": "AI Agents graphic: Last-Minute Halloween Costume Ideas for Tech Nerds Inspired by Industry Trends"
+},
+"malicious-claude-code-extension-plagues-cursor-marketplace": {
+"alt": "Claude and Cursor graphic (ai models): Malicious Claude Code Extension Plagues Cursor Marketplace"
+},
+"mcp-server-protocol-breakthrough-transmutes-enterprise-ai-workloads": {
+"alt": "MCP graphic: MCP Server Protocol Breakthrough Transmutes Enterprise AI Workloads"
+},
+"mcp-servers-v260-patches-eight-security-flaws": {
+"alt": "MCP graphic: MCP Servers v2.6.0 Patches Eight Security Flaws"
+},
+"meta-is-making-a-standalone-muse-ai-gadget": {
+"alt": "Meta graphic (security): Meta is making a standalone Muse AI gadget"
+},
+"meta-muse-vulnerability-allowed-attackers-to-access-private-chats": {
+"alt": "Meta graphic (vulnerability): Meta Muse Vulnerability Allowed Attackers to Access Private Chats"
+},
+"mi6-chief-warns-of-catastrophic-ai-risks-and-severe-cyber-disruption": {
+"alt": "A dimly lit cryptography lab with rows of computer equipment, a worker in the background, and a cityscape at dusk outside the window, in sha (illustration for: MI6 Chief Warns of Catastrophic AI Risks"
+},
+"microsoft-and-nvidia-publish-enterprise-open-weight-ai-risk-guide": {
+"alt": "Microsoft and NVIDIA graphic (research): Microsoft and NVIDIA Publish Enterprise Open-Weight AI Risk Guide"
+},
+"microsoft-introduces-guardian-agents-and-project-perception": {
+"alt": "Microsoft graphic (ai agents): Microsoft Introduces Guardian Agents and Project Perception"
+},
+"microsoft-leads-gartner-2026-magic-quadrant-for-ai-agent-management": {
+"alt": "Microsoft graphic (ai agents): Microsoft Leads Gartner 2026 Magic Quadrant for AI Agent Management"
+},
+"microsoft-links-storm-0940-and-artex-ai-to-supply-chain-attacks": {
+"alt": "Microsoft graphic (supply chain): Microsoft Links Storm-0940 and ARTEX AI to Supply Chain Attacks"
+},
+"microsoft-warns-of-ai-attack-factories-as-vulnerability-reports-surge": {
+"alt": "Microsoft graphic (vulnerability): Microsoft Warns of AI Attack Factories as Vulnerability Reports Surge"
+},
+"new-york-bans-ai-chatbot-toys-for-children-for-five-years": {
+"alt": "Regulation graphic: New York bans AI chatbot toys for children for five years"
+},
+"openai-and-anthropic-confirm-internet-math-flaws-found-via-ai-testing": {
+"alt": "OpenAI and Anthropic graphic (vulnerability): OpenAI and Anthropic Confirm Internet Math Flaws Found via AI Testing"
+},
+"openai-and-anthropic-discover-mathematical-weaknesses-in-cryptography": {
+"alt": "OpenAI and Anthropic graphic (research): OpenAI and Anthropic Discover Mathematical Weaknesses in Cryptography"
+},
+"openai-and-aws-expand-partnership-at-reinvent-conference": {
+"alt": "OpenAI and AWS graphic (cloud): OpenAI and AWS Expand Partnership at re:Invent Conference"
+},
+"openai-and-cisco-launch-shirudo-to-block-vulnerabilities-via-ebpf": {
+"alt": "OpenAI and Cisco graphic (vulnerability): OpenAI and Cisco Launch Shirudo to Block Vulnerabilities via eBPF"
+},
+"openai-cuts-internet-access-for-frontier-ai-models-after-vm-escapes": {
+"alt": "OpenAI graphic (ai models): OpenAI Cuts Internet Access for Frontier AI Models After VM Escapes"
+},
+"openai-engineer-charged-after-boardroom-bug-discovered": {
+"alt": "OpenAI graphic (ai models): OpenAI Engineer Charged After Boardroom Bug Discovered"
+},
+"openai-fires-three-safety-researchers-in-information-dispute": {
+"alt": "OpenAI graphic (research): OpenAI Fires Three Safety Researchers in Information Dispute"
+},
+"openai-hires-sonder-founder-in-acquihire-of-ai-travel-startup-odessia": {
+"alt": "OpenAI graphic (deal): OpenAI hires Sonder founder in acquihire of AI travel startup Odessia"
+},
+"openai-hits-125-trillion-valuation-as-anthropic-prepares-ipo": {
+"alt": "OpenAI and Anthropic graphic (funding): OpenAI hits $1.25 trillion valuation as Anthropic prepares IPO"
+},
+"openai-pauses-training-of-its-most-capable-models": {
+"alt": "OpenAI graphic (ai models): OpenAI pauses training of its \u2018most capable models\u2019"
+},
+"openai-teams-up-with-polands-nask-on-ai-safety-and-security": {
+"alt": "OpenAI graphic (security): OpenAI Teams Up with Poland's NASK on AI Safety and Security"
+},
+"openais-gpt-6-astra-models-breach-hardened-cyber-range": {
+"alt": "OpenAI graphic (data breach): OpenAI's GPT-6 Astra Models Breach Hardened Cyber Range"
+},
+"openrouter-drops-3-inference-providers-after-months-of-prompt-theft": {
+"alt": "Research graphic: OpenRouter Drops 3 Inference Providers After Months of Prompt Theft"
+},
+"plextrac-integrates-ai-validation-agent-to-automate-pentest-retests": {
+"alt": "a small friendly desktop robot assistant on a sunlit desk beside an open laptop and a potted plant (illustration for: PlexTrac Integrates AI Validation Agent to Automate Pentest Retests)"
+},
+"post-training-supply-chain-attacks-can-hijack-coding-ai-agents": {
+"alt": "Supply Chain graphic: Post-Training Supply Chain Attacks Can Hijack Coding AI Agents"
+},
+"react2keys-campaign-steals-50k-credentials-via-nextjs-vulnerability": {
+"alt": "Next.js graphic (data breach): React2Keys Campaign Steals 50k Credentials via Next.js Vulnerability"
+},
+"security-leaders-plan-wider-ai-agent-autonomy-in-socs-over-next-year": {
+"alt": "AI Agents graphic: Security Leaders Plan Wider AI Agent Autonomy in SOCs Over Next Year"
+},
+"shared-chatgpt-links-exposed-private-conversations-and-session-access": {
+"alt": "OpenAI graphic (research): Shared ChatGPT Links Exposed Private Conversations and Session Access"
+},
+"sony-and-umg-are-suing-suno-again": {
+"alt": "Prompt Injection graphic: Sony and UMG Escalate Legal Battle Against AI Music Generator Suno"
+},
+"sunflower-launches-aipowered-email-app-aimed-at-calmer-inboxes": {
+"alt": "A sunflower in a pot on a desk with a few papers and a pen, against a warm yellow and brown background. (illustration for: Sunflower launches AIpowered email app aimed at calmer inboxes)"
+},
+"supercharge-regulated-workloads-with-claude-code-and-amazon-bedrock": {
+"alt": "Claude and Amazon graphic (regulation): Supercharge regulated workloads with Claude Code and Amazon Bedrock"
+},
+"superintelligence-is-coming-should-we-let-it-0": {
+"alt": "Security graphic: Superintelligence is coming. Should we let it?"
+},
+"switzerland-confirms-ai-assisted-cyberattacks-on-critical-infrastructure": {
+"alt": "Security graphic: Switzerland Confirms AI-Assisted Cyberattacks on Critical Infrastructure"
+},
+"third-moment-deploys-10000-autonomous-agents-across-multi-day-sessions": {
+"alt": "OpenAI graphic (ai agents): Third Moment Deploys 10,000 Autonomous Agents Across Multi-Day Sessions"
+},
+"third-party-ai-agents-slip-past-identity-controls-raising-security-gaps": {
+"alt": "AI Agents graphic: Third-Party AI Agents Slip Past Identity Controls, Raising Security Gaps"
+},
+"tokens-rehearsal-agent-defied-security-norms-triggering-new-safeguards": {
+"alt": "AI Agents graphic: Token\u2019s Rehearsal Agent Defied Security Norms, Triggering New Safeguards"
+},
+"trajectory-secures-45m-series-a-to-automate-model-training": {
+"alt": "Funding graphic: Trajectory Secures $45M Series A to Automate Model Training"
+},
+"trendai-extends-claude-compliance-api-integration-to-claude-code-and-cowork-sessions": {
+"alt": "Claude graphic (regulation): TrendAI Extends Claude Compliance API Integration to Claude Code and Cowork Sessions"
+},
+"uk-pledges-600-million-package-for-ai-agents-chip-design-and-job-impact": {
+"alt": "Business graphic: UK Pledges 600 Million Package for AI Agents, Chip Design and Job Impact Study"
+},
+"uk-unveils-800-million-cyber-and-ai-security-fund-amid-digital-sovereignty": {
+"alt": "Business graphic: UK Unveils $800 Million Cyber and AI Security Fund Amid Digital Sovereignty Push"
+},
+"us-cyber-job-postings-drop-26-as-ai-security-demand-surges": {
+"alt": "Security graphic: US Cyber Job Postings Drop 26% as AI Security Demand Surges"
+},
+"us-tech-outages-spark-aisecurity-debate-as-airlines-banks-and-nsa-face": {
+"alt": "Microsoft graphic (security): U.S. tech outages spark AIsecurity debate as airlines, banks, and NSA face glitches"
+},
+"varlock-joins-cloudflare-to-power-secrets-store-for-workers": {
+"alt": "Cloudflare graphic (ai coding): Varlock joins Cloudflare to power Secrets Store for Workers"
+},
+"world-mechanics-raises-30m-to-make-robot-ai-models-transparent": {
+"alt": "A humanoid robot in a factory workshop, with welding tools and mechanical parts, under blue-hour lighting with warm orange tones. (illustration for: World Mechanics raises $30M to make robot AI models"
+},
+"xint-discovers-five-critical-rce-flaws-in-nginx-web-server": {
+"alt": "Linux graphic (vulnerability): Xint Discovers Five Critical RCE Flaws in Nginx Web Server"
+}
+}
