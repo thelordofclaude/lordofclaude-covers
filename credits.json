@@ -20,6 +20,9 @@
 "aidriven-attacks-disrupt-unemployment-portals-in-17-us-states": {
 "alt": "Security graphic: AIDriven Attacks Disrupt Unemployment Portals in 17 U.S. States"
 },
+"amazon-imposes-pre-approval-safety-policy-on-ai-toys": {
+"alt": "A toy box with AI-enabled toys, a child's drawing, and a safety certification document, in a muted, natural color palette. (illustration for: Amazon Imposes Pre-Approval Safety Policy on AI Toys)"
+},
 "amazon-threat-intel-finds-chinese-cybercrime-using-artex-ai-agents": {
 "alt": "Amazon and Intel graphic (ai agents): Amazon Threat Intel Finds Chinese Cybercrime Using ARTEX AI Agents"
 },
@@ -28,6 +31,9 @@
 },
 "anthropic-loosens-claudes-cyber-restrictions-for-verified-defenders": {
 "alt": "Anthropic graphic (ai models): Anthropic loosens Claude\u2019s cyber restrictions for verified defenders"
+},
+"anthropic-publishes-lattice-cryptography-papers-and-lean-formalization": {
+"alt": "A close-up of a lattice structure, with interlocking metal or glass elements, set against a neutral background with earthy tones, evoking a  (illustration for: Anthropic Publishes Lattice Cryptography"
 },
 "anthropic-restricts-claude-models-to-prevent-encryption-exploits": {
 "alt": "Anthropic graphic (encryption): Anthropic Restricts Claude Models to Prevent Encryption Exploits"
@@ -50,6 +56,9 @@
 "aws-iam-preview-grants-unique-identities-to-ai-agents": {
 "alt": "AWS graphic (cloud): AWS IAM Preview Grants Unique Identities to AI Agents"
 },
+"aws-releases-open-source-credential-daemon-for-ai-agents": {
+"alt": "A laptop with a small, secure microcontroller chip on the desk, surrounded by developer tools and a natural wood tone, with a warm beige and (illustration for: AWS Releases Open Source Credential Daem"
+},
 "brava-security-launches-from-stealth-with-15-million-seed-round": {
 "alt": "Business graphic: Brava Security Launches From Stealth With $15 Million Seed Round"
 },
@@ -62,6 +71,9 @@
 "canva-unveils-cora-ai-assistant-to-cut-costs-after-layoffs": {
 "alt": "a modern glass office tower at dusk seen from below, a few floors lit, low angle (illustration for: Canva unveils Cora AI assistant to cut costs after layoffs)"
 },
+"cisa-warns-of-numerous-ai-attacks-on-us-infrastructure": {
+"alt": "A US government building's control room with a power grid map, industrial equipment, and a warning light, in a natural colour palette of blu (illustration for: CISA Warns of Numerous AI Attacks on US "
+},
 "cisco-opensources-project-quarry-to-spot-malicious-ai-agent-behavior": {
 "alt": "Cisco graphic (ai agents): Cisco opensources Project Quarry to spot malicious AI agent behavior"
 },
@@ -73,6 +85,12 @@
 },
 "claude-opus-55-delivers-fable-51-performance-and-costs-40-less": {
 "alt": "Claude graphic (business): Claude Opus 5.5 delivers Fable 5.1 performance \u2013 and costs 40% less"
+},
+"critical-flaws-in-python-library-orjson-leave-millions-of-systems": {
+"alt": "Python graphic (vulnerability): Critical Flaws in Python Library orjson Leave Millions of Systems Vulnerable"
+},
+"critical-veeam-and-codesys-flaws-lead-latest-security-updates": {
+"alt": "Industrial control panel with cracked glass, CODESYS runtime systems components, and robotic arms in a dark factory setting with muted blues (illustration for: Critical Veeam and CODESYS Flaws Lead La"
 },
 "crowdstrike-buys-zscaler-for-439b-as-nginx-flaws-emerge": {
 "alt": "CrowdStrike and Zscaler graphic (deal): CrowdStrike Buys Zscaler for $43.9B as NGINX Flaws Emerge"
@@ -92,6 +110,12 @@
 "eu-proposes-quantum-act-and-sovereign-fund-to-scale-deep-tech": {
 "alt": "Research graphic: EU Proposes Quantum Act and Sovereign Fund to Scale Deep Tech"
 },
+"experts-clarify-ai-discovered-encryption-attacks-and-pqc-plans": {
+"alt": "A lattice structure in a mathematics or materials science lab, with metallic or crystalline textures, earthy tones, and warm lighting. (illustration for: Experts Clarify AI-Discovered Encryption Attac"
+},
+"fake-mcp-servers-on-github-target-claude-and-cursor-users": {
+"alt": "A GitHub-themed robotic arm reaching for a circuit board with a Python script-loaded microcontroller, amidst a backdrop of natural wood and  (illustration for: Fake MCP Servers on GitHub Target Claude"
+},
 "fbi-warns-autonomous-ai-frameworks-target-infrastructure": {
 "alt": "A darkened control room with industrial machinery, strong metal beams, and a cityscape at dusk through the window, with a subtle pink tint a (illustration for: FBI Warns Autonomous AI Frameworks Targe"
 },
@@ -103,6 +127,9 @@
 },
 "github-and-microsoft-pilot-ai-security-system-codename-mdash": {
 "alt": "GitHub and Microsoft graphic (security): GitHub and Microsoft Pilot AI Security System Codename MDASH"
+},
+"github-details-security-strategies-as-ai-written-code-risks-grow": {
+"alt": "A dimly lit coding workspace with a computer, a pull request document, and a vulnerability report on a desk, under soft blue-hour lighting. (illustration for: GitHub details security strategies as AI-"
 },
 "google-cloud-races-to-catch-up-in-the-ai-deployment-wars-wit-0": {
 "alt": "Google graphic (cloud): Google Cloud races to catch up in the AI deployment wars with Accenture deal"
@@ -130,6 +157,9 @@
 },
 "malicious-claude-code-extension-plagues-cursor-marketplace": {
 "alt": "Claude and Cursor graphic (ai models): Malicious Claude Code Extension Plagues Cursor Marketplace"
+},
+"malware-developers-weaponize-reverse-engineering-ai-tools": {
+"alt": "A banking counter with a masked ATM, a security camera, and a subtle crack in the glass. (illustration for: Malware Developers Weaponize Reverse Engineering AI Tools)"
 },
 "mcp-server-protocol-breakthrough-transmutes-enterprise-ai-workloads": {
 "alt": "MCP graphic: MCP Server Protocol Breakthrough Transmutes Enterprise AI Workloads"
@@ -163,6 +193,9 @@
 },
 "new-york-bans-ai-chatbot-toys-for-children-for-five-years": {
 "alt": "Regulation graphic: New York bans AI chatbot toys for children for five years"
+},
+"nvidia-patches-critical-zero-click-flaw-in-cuda-quantum": {
+"alt": "A GPU processor with a small hairline crack, on a laboratory workbench with microchips and circuit boards, in a neutral grey and silver pale (illustration for: NVIDIA Patches Critical Zero-Click Flaw "
 },
 "openai-and-anthropic-confirm-internet-math-flaws-found-via-ai-testing": {
 "alt": "OpenAI and Anthropic graphic (vulnerability): OpenAI and Anthropic Confirm Internet Math Flaws Found via AI Testing"
