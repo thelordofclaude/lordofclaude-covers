@@ -11,8 +11,14 @@
 "ai-graveyard-grows-as-openai-and-tech-giants-trim-failed-products": {
 "alt": "OpenAI graphic (chips): AI Graveyard Grows as OpenAI and Tech Giants Trim Failed Products"
 },
+"ai-inference-providers-breached-prompt-data-stolen-in-dragos-study": {
+"alt": "a garden hose with a spreading leak soaking a dry wooden deck, sunlight glinting on the water (illustration for: AI Inference Providers Breached, Prompt Data Stolen in Dragos Study)"
+},
 "ai-phishing-and-automated-tools-drive-surge-in-q3-ransomware-attacks": {
 "alt": "Scam graphic: AI Phishing and Automated Tools Drive Surge in Q3 Ransomware Attacks"
+},
+"aiassisted-attacks-automate-unauthorized-payments-at-indian-banks-and": {
+"alt": "Indian bank counter with transaction receipts and a breached API terminal in the background, in muted tones of gray and beige. (illustration for: AIassisted attacks automate unauthorized payments at I"
 },
 "aiassisted-threat-actor-breaches-apereo-cas-steals-9000-mfa-secrets": {
 "alt": "Data Breach graphic: AIAssisted Threat Actor Breaches Apereo CAS, Steals 9,000 MFA Secrets"
@@ -62,6 +68,9 @@
 "aws-introduces-enterprise-managed-authorization-for-ai-agents": {
 "alt": "towering white cumulus clouds over a modern glass building under a deep blue sky (illustration for: AWS Introduces Enterprise-Managed Authorization for AI Agents)"
 },
+"aws-launches-api-portal-and-waf-rule-groups-to-secure-apis-and-ai-endpoints": {
+"alt": "A large, metallic API gateway connector with a plug and socket about to connect, set against a cloudy, grey-blue sky with a subtle, gradient (illustration for: AWS launches API Portal and WAF rule gro"
+},
 "aws-releases-open-source-credential-daemon-for-ai-agents": {
 "alt": "A laptop with a small, secure microcontroller chip on the desk, surrounded by developer tools and a natural wood tone, with a warm beige and (illustration for: AWS Releases Open Source Credential Daem"
 },
@@ -104,6 +113,9 @@
 "crowdstrike-buys-zscaler-for-439b-as-nginx-flaws-emerge": {
 "alt": "CrowdStrike and Zscaler graphic (deal): CrowdStrike Buys Zscaler for $43.9B as NGINX Flaws Emerge"
 },
+"defenders-face-artex-an-ai-penetration-testing-framework": {
+"alt": "A cracked glass window of a Microsoft office building with a robotic arm in the foreground, set against a warm orange and grey concrete back (illustration for: Defenders Face ARTEX, an AI Penetration "
+},
 "device-code-phishing-can-hijack-github-copilot-cli-sessions": {
 "alt": "GitHub Copilot and Microsoft graphic (scam): Device code phishing can hijack GitHub Copilot CLI sessions"
 },
@@ -113,11 +125,17 @@
 "doordash-hit-by-november-cyberattack-using-automated-ai-tools": {
 "alt": "DoorDash graphic (security): DoorDash Hit by November Cyberattack Using Automated AI Tools"
 },
+"drupal-core-cve2026132165-fail2install-exploited-after-anthropic-scan": {
+"alt": "A Drupal website development office at blue hour, with a hairline crack across a glass window, a desk lamp shining on a CMS manual, and a su (illustration for: Drupal Core CVE2026132165 \u2018Fail2Install\u2019"
+},
 "eu-ai-act-enforcement-schedule-and-japan-framework-clarified": {
 "alt": "Regulation graphic: EU AI Act Enforcement Schedule and Japan Framework Clarified"
 },
 "eu-proposes-quantum-act-and-sovereign-fund-to-scale-deep-tech": {
 "alt": "Research graphic: EU Proposes Quantum Act and Sovereign Fund to Scale Deep Tech"
+},
+"european-commission-confirms-ai-assisted-attack-disrupted-key-services": {
+"alt": "European Commission headquarters at blue hour, with illuminated windows and a subtle EU flag, reflecting on wet pavement (illustration for: European Commission Confirms AI-Assisted Attack Disrupted Ke"
 },
 "experts-clarify-ai-discovered-encryption-attacks-and-pqc-plans": {
 "alt": "A lattice structure in a mathematics or materials science lab, with metallic or crystalline textures, earthy tones, and warm lighting. (illustration for: Experts Clarify AI-Discovered Encryption Attac"
@@ -206,6 +224,9 @@
 "microsoft-warns-of-ai-attack-factories-as-vulnerability-reports-surge": {
 "alt": "Microsoft graphic (vulnerability): Microsoft Warns of AI Attack Factories as Vulnerability Reports Surge"
 },
+"mitel-micollab-zero-days-exploited-in-suspected-ai-attacks": {
+"alt": "A Mitel phone system in a dark office, with a small crack in the phone's screen and a subtle shadow of a beetle on the circuit board, in sha (illustration for: Mitel MiCollab Zero-Days Exploited in Su"
+},
 "new-york-bans-ai-chatbot-toys-for-children-for-five-years": {
 "alt": "Regulation graphic: New York bans AI chatbot toys for children for five years"
 },
@@ -217,6 +238,9 @@
 },
 "nvidia-patches-critical-zero-click-flaw-in-cuda-quantum": {
 "alt": "A GPU processor with a small hairline crack, on a laboratory workbench with microchips and circuit boards, in a neutral grey and silver pale (illustration for: NVIDIA Patches Critical Zero-Click Flaw "
+},
+"openai-and-anthropic-accelerate-encryption-upgrades-after-ai-cryptanalysis": {
+"alt": "OpenAI and Anthropic graphic (encryption): OpenAI and Anthropic Accelerate Encryption Upgrades After AI Cryptanalysis Breakthroughs"
 },
 "openai-and-anthropic-confirm-internet-math-flaws-found-via-ai-testing": {
 "alt": "OpenAI and Anthropic graphic (vulnerability): OpenAI and Anthropic Confirm Internet Math Flaws Found via AI Testing"
@@ -272,11 +296,17 @@
 "sakana-ai-details-homegrown-sawara-model-plans": {
 "alt": "A Japanese-style torii gate with a neural network-patterned base, set against a warm sunset background with cherry blossoms. (illustration for: Sakana AI Details Homegrown Sawara Model Plans)"
 },
+"securing-ai-speed-environments-beyond-quarterly-snapshots": {
+"alt": "a lighthouse on a rocky coast sweeping its beam across a stormy turquoise sea at dusk (illustration for: Securing AI-Speed Environments Beyond Quarterly Snapshots)"
+},
 "security-leaders-plan-wider-ai-agent-autonomy-in-socs-over-next-year": {
 "alt": "AI Agents graphic: Security Leaders Plan Wider AI Agent Autonomy in SOCs Over Next Year"
 },
 "shared-chatgpt-links-exposed-private-conversations-and-session-access": {
 "alt": "OpenAI graphic (research): Shared ChatGPT Links Exposed Private Conversations and Session Access"
+},
+"signal-restricts-mobile-screenshots-to-block-os-level-ai-agents": {
+"alt": "A smartphone with a blurred screen, set against a neutral grey background, with a subtle robotic arm reaching out to capture it, in shades o (illustration for: Signal Restricts Mobile Screenshots to B"
 },
 "sony-and-umg-are-suing-suno-again": {
 "alt": "Prompt Injection graphic: Sony and UMG Escalate Legal Battle Against AI Music Generator Suno"
@@ -319,6 +349,9 @@
 },
 "us-cyber-job-postings-drop-26-as-ai-security-demand-surges": {
 "alt": "Security graphic: US Cyber Job Postings Drop 26% as AI Security Demand Surges"
+},
+"us-government-considers-soft-nationalization-of-ai-companies": {
+"alt": "A courthouse hearing room with wooden panels, a flag, and a podium, set against a warm beige and brown colour palette. (illustration for: U.S. Government Considers Soft Nationalization of AI Companies"
 },
 "us-seizes-17-billion-in-global-crackdown-on-scam-rings": {
 "alt": "A courthouse entrance with stone pillars, wooden doors, and a warm golden light, surrounded by lush green trees. (illustration for: US Seizes $17 Billion in Global Crackdown on Scam Rings)"
