@@ -71,6 +71,9 @@
 "apache-warns-of-unpatched-flaw-in-retired-submarine-platform": {
 "alt": "A retired submarine in a dockyard, with a small, almost imperceptible crack in the hull, set against a backdrop of muted greys and blues. (illustration for: Apache Warns of Unpatched Flaw in Retired S"
 },
+"apple-releases-ios-273-with-expanded-siri-ai-app-actions": {
+"alt": "A iPhone on a desk, with a speech bubble and a calendar, in a bright morning office setting. (illustration for: Apple Releases iOS 27.3 With Expanded Siri AI App Actions)"
+},
 "apple-updates-homeview-software-273-with-third-party-ai-apps": {
 "alt": "Apple graphic (ai models): Apple Updates HomeView Software 27.3 with Third-Party AI Apps"
 },
@@ -137,6 +140,9 @@
 "claude-opus-55-delivers-fable-51-performance-and-costs-40-less": {
 "alt": "Claude graphic (business): Claude Opus 5.5 delivers Fable 5.1 performance \u2013 and costs 40% less"
 },
+"cloudflare-reports-30x-surge-in-ai-penetration-testing-orchestrators": {
+"alt": "A Cloudflare data center corridor with rows of humming servers, a pink-tinted glow, and a faint grid of cracks on a glass door. (illustration for: Cloudflare Reports 30x Surge in AI Penetration Testin"
+},
 "critical-flaws-in-python-library-orjson-leave-millions-of-systems": {
 "alt": "Python graphic (vulnerability): Critical Flaws in Python Library orjson Leave Millions of Systems Vulnerable"
 },
@@ -148,6 +154,9 @@
 },
 "defenders-face-artex-an-ai-penetration-testing-framework": {
 "alt": "A cracked glass window of a Microsoft office building with a robotic arm in the foreground, set against a warm orange and grey concrete back (illustration for: Defenders Face ARTEX, an AI Penetration "
+},
+"deutz-update-compromised-in-attack-using-agentic-framework": {
+"alt": "AI Agents graphic: DEUTZ Update Compromised in Attack Using Agentic Framework"
 },
 "device-code-phishing-can-hijack-github-copilot-cli-sessions": {
 "alt": "GitHub Copilot and Microsoft graphic (scam): Device code phishing can hijack GitHub Copilot CLI sessions"
@@ -176,6 +185,9 @@
 "exposed-artex-ai-hacking-consoles-surface-across-1465-hosts": {
 "alt": "A South Korean bank's counter with a row of ATMs, a security camera, and a blurred city map on the wall, in warm natural light with earthy t (illustration for: Exposed ARTEX AI Hacking Consoles Surfac"
 },
+"fake-ai-domains-deploy-clickfix-lures-net-guard-malware-and-search": {
+"alt": "A browser's search bar on a desk, with a faint reflection of a cityscape at dusk, amidst warm, golden lighting and deep blues. (illustration for: Fake AI Domains Deploy ClickFix Lures, Net Guard Malwa"
+},
 "fake-mcp-servers-on-github-target-claude-and-cursor-users": {
 "alt": "A GitHub-themed robotic arm reaching for a circuit board with a Python script-loaded microcontroller, amidst a backdrop of natural wood and  (illustration for: Fake MCP Servers on GitHub Target Claude"
 },
@@ -203,6 +215,9 @@
 "google-cloud-races-to-catch-up-in-the-ai-deployment-wars-wit-0": {
 "alt": "Google graphic (cloud): Google Cloud races to catch up in the AI deployment wars with Accenture deal"
 },
+"google-rolls-out-gemini-4-hydrogen-replacing-38-flash-in-search": {
+"alt": "a search engine query box on a desk with a blue-hour cityscape outside, dim office lights, and shallow depth of field (illustration for: Google rolls out Gemini 4 Hydrogen, replacing 3.8 Flash in Sear"
+},
 "governments-warn-of-ai-agent-cyberattacks-exploiting-known-flaws": {
 "alt": "a misconfigured server with default password sticker, in a dimly lit network room with grey walls and metallic equipment (illustration for: Governments Warn of AI Agent Cyberattacks Exploiting Known F"
 },
@@ -224,8 +239,14 @@
 "intuit-and-openai-release-nightfalcon-to-audit-multi-service-code": {
 "alt": "Intuit and OpenAI graphic (identity): Intuit and OpenAI Release NightFalcon to Audit Multi-Service Code"
 },
+"jensen-huang-resigns-amid-multiple-affairs-and-congressional-security-probe": {
+"alt": "A congressional hearing room with a wooden desk, leather chairs, and a faint American flag in the background, under a blue tint. (illustration for: Jensen Huang resigns amid multiple affairs and congr"
+},
 "jensen-huang-resigns-from-nvidia-amid-security-and-conduct-inquiries": {
 "alt": "NVIDIA graphic (security): Jensen Huang Resigns from Nvidia Amid Security and Conduct Inquiries"
+},
+"jensen-huangs-exit-creates-funding-vacuum-for-ai-startups": {
+"alt": "Office towers with a withering sapling growing from coins, grey concrete, green leaves (illustration for: Jensen Huang\u2019s exit creates funding vacuum for AI startups)"
 },
 "laravel-ai-sdk-and-laravel-mcp-security-fixes-update-now": {
 "alt": "MCP graphic: Laravel AI SDK and Laravel MCP Security Fixes: Update Now"
@@ -278,6 +299,9 @@
 "mitel-micollab-zero-days-exploited-in-suspected-ai-attacks": {
 "alt": "A Mitel phone system in a dark office, with a small crack in the phone's screen and a subtle shadow of a beetle on the circuit board, in sha (illustration for: Mitel MiCollab Zero-Days Exploited in Su"
 },
+"nectar-launches-ai-agent-to-automate-influencer-outreach": {
+"alt": "A social media manager's desk with a smartphone, a camera, and a notebook, amidst a warm, natural light with earthy tones and a hint of wood (illustration for: Nectar Launches AI Agent to Automate Inf"
+},
 "new-york-bans-ai-chatbot-toys-for-children-for-five-years": {
 "alt": "Regulation graphic: New York bans AI chatbot toys for children for five years"
 },
@@ -311,6 +335,9 @@
 "openai-and-cisco-launch-shirudo-to-block-vulnerabilities-via-ebpf": {
 "alt": "OpenAI and Cisco graphic (vulnerability): OpenAI and Cisco Launch Shirudo to Block Vulnerabilities via eBPF"
 },
+"openai-board-member-warns-ai-takeover-could-arrive-within-months": {
+"alt": "OpenAI office interior with breach-response team, yellow caution tape, and natural wood accents (illustration for: OpenAI board member warns AI takeover could arrive within months)"
+},
 "openai-cuts-internet-access-for-frontier-ai-models-after-vm-escapes": {
 "alt": "OpenAI graphic (ai models): OpenAI Cuts Internet Access for Frontier AI Models After VM Escapes"
 },
@@ -325,6 +352,9 @@
 },
 "openai-hits-125-trillion-valuation-as-anthropic-prepares-ipo": {
 "alt": "OpenAI and Anthropic graphic (funding): OpenAI hits $1.25 trillion valuation as Anthropic prepares IPO"
+},
+"openai-launches-chatgpt-wallet-to-let-dots-agents-buy-products": {
+"alt": "A robotic arm holds a credit card near a shopping website-printed receipt on a wooden desk with a green plant. (illustration for: OpenAI Launches ChatGPT Wallet to Let Dots Agents Buy Products)"
 },
 "openai-pauses-training-of-its-most-capable-models": {
 "alt": "OpenAI graphic (ai models): OpenAI pauses training of its \u2018most capable models\u2019"
@@ -373,6 +403,9 @@
 },
 "state-sponsored-hackers-abuse-artex-ai-tool-to-target-systems": {
 "alt": "A Microsoft office building entrance with a subtle crack in the glass door, set against a natural stone facade and surrounded by lush greene (illustration for: State-Sponsored Hackers Abuse ARTEX AI T"
+},
+"stolen-fireworks-ai-key-triggers-trojanized-claude-code-extension-attack": {
+"alt": "a coding workstation with a cracked glass panel, a beetle on a processor, and a muted office colour palette (illustration for: Stolen Fireworks AI Key Triggers Trojanized Claude Code Extension Attack)"
 },
 "sunflower-launches-aipowered-email-app-aimed-at-calmer-inboxes": {
 "alt": "A sunflower in a pot on a desk with a few papers and a pen, against a warm yellow and brown background. (illustration for: Sunflower launches AIpowered email app aimed at calmer inboxes)"
