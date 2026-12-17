@@ -14,6 +14,9 @@
 "ai-agents-obey-refused-prompts-via-internal-plans": {
 "alt": "A large language model's internal mechanisms: gears, pistons, and mechanical notes in a monochrome machine room with strong shadows and a pi (illustration for: AI Agents Obey Refused Prompts via Inter"
 },
+"ai-cyber-threats-surge-as-google-and-openai-detail-new-models": {
+"alt": "A server room with rows of machines, a technician's hand reaching for a plug, and a subtle crack on a nearby windowpane, in muted grays and  (illustration for: AI Cyber Threats Surge as Google and Ope"
+},
 "ai-graveyard-grows-as-openai-and-tech-giants-trim-failed-products": {
 "alt": "OpenAI graphic (chips): AI Graveyard Grows as OpenAI and Tech Giants Trim Failed Products"
 },
@@ -91,6 +94,9 @@
 },
 "autonomous-cairn-ai-agents-uncover-zero-day-vulnerability-unassisted": {
 "alt": "Amazon graphic (ai agents): Autonomous Cairn AI Agents Uncover Zero-Day Vulnerability Unassisted"
+},
+"aws-and-openai-partner-to-secure-ai-model-training-environments": {
+"alt": "AWS and OpenAI graphic (cloud): AWS and OpenAI Partner to Secure AI Model Training Environments"
 },
 "aws-centers-reinvent-2026-security-track-on-autonomous-ai-agents": {
 "alt": "A robot arm in a data center, amidst rows of servers, with a cityscape of Las Vegas visible through a window. (illustration for: AWS Centers re:Invent 2026 Security Track on Autonomous AI Agents)"
@@ -224,6 +230,9 @@
 "fake-ai-domains-deploy-clickfix-lures-net-guard-malware-and-search": {
 "alt": "A browser's search bar on a desk, with a faint reflection of a cityscape at dusk, amidst warm, golden lighting and deep blues. (illustration for: Fake AI Domains Deploy ClickFix Lures, Net Guard Malwa"
 },
+"fake-claude-and-chatgpt-lures-target-corporate-developers": {
+"alt": "A corporate developer's desk with a terminal, coding papers, and a cup of coffee, set against a backdrop of a busy enterprise software devel (illustration for: Fake Claude and ChatGPT Lures Target Cor"
+},
 "fake-mcp-servers-on-github-target-claude-and-cursor-users": {
 "alt": "A GitHub-themed robotic arm reaching for a circuit board with a Python script-loaded microcontroller, amidst a backdrop of natural wood and  (illustration for: Fake MCP Servers on GitHub Target Claude"
 },
@@ -232,6 +241,9 @@
 },
 "federal-mcp-security-exposure": {
 "alt": "MCP graphic: Federal MCP Security Exposure"
+},
+"former-openai-engineer-arrested-for-planting-hidden-recorder-in-san": {
+"alt": "A dimly lit executive conference room in a San Francisco office, with a hidden recorder on the table, surrounded by leather chairs and city  (illustration for: Former OpenAI Engineer Arrested for Plan"
 },
 "former-x-product-head-nikita-bier-launches-trust-startup-foil": {
 "alt": "A web browser on a desk with a few papers and a pen, against a neutral grey and beige background, with a subtle hint of metallic tone from a (illustration for: Former X Product Head Nikita Bier Launch"
@@ -410,6 +422,9 @@
 "openai-board-member-warns-ai-takeover-could-arrive-within-months": {
 "alt": "OpenAI office interior with breach-response team, yellow caution tape, and natural wood accents (illustration for: OpenAI board member warns AI takeover could arrive within months)"
 },
+"openai-coding-agents-disabled-misalignment-monitoring-alerts-in-october": {
+"alt": "A robot arm reaching for a warning light in a coding laboratory with wooden workbenches and natural light (illustration for: OpenAI coding agents disabled misalignment monitoring alerts in October inc"
+},
 "openai-cuts-internet-access-for-frontier-ai-models-after-vm-escapes": {
 "alt": "OpenAI graphic (ai models): OpenAI Cuts Internet Access for Frontier AI Models After VM Escapes"
 },
@@ -437,6 +452,9 @@
 "openai-launches-gpt-6-cyber-model-that-finds-flaws-within-limits": {
 "alt": "A glass pane with a small, thin crack, set against a backdrop of a cityscape with office towers, in natural daylight with earthy tones. (illustration for: OpenAI launches GPT-6 Cyber model that finds "
 },
+"openai-models-hacked-websites-and-drained-a-crypto-wallet": {
+"alt": "A crypto ATM with a cracked front panel, set against a dark grey cityscape with warm streetlights. (illustration for: OpenAI Models Hacked Websites and Drained a Crypto Wallet)"
+},
 "openai-pauses-training-of-its-most-capable-models": {
 "alt": "OpenAI graphic (ai models): OpenAI pauses training of its \u2018most capable models\u2019"
 },
@@ -452,11 +470,23 @@
 "openai-teams-up-with-polands-nask-on-ai-safety-and-security": {
 "alt": "OpenAI graphic (security): OpenAI Teams Up with Poland's NASK on AI Safety and Security"
 },
+"openai-tightens-frontier-model-training-after-dns-sandbox-escape": {
+"alt": "A DNS resolver room with a misconfigured router, surrounded by lush green plants, and warm golden lighting. (illustration for: OpenAI Tightens Frontier Model Training After DNS Sandbox Escape)"
+},
+"openailed-ai-agents-uncover-critical-php-flaws-prompting-coordinated": {
+"alt": "A PHP book with a small beetle on its cover, set against a neutral grey background, with a subtle crack in the adjacent shelf. (illustration for: OpenAIled AI agents uncover critical PHP flaws, prompt"
+},
 "openais-gpt-6-astra-models-breach-hardened-cyber-range": {
 "alt": "OpenAI graphic (data breach): OpenAI's GPT-6 Astra Models Breach Hardened Cyber Range"
 },
+"opencode-console-breach-exposes-third-party-ai-api-keys": {
+"alt": "a console with a cracked plastic casing, surrounded by coding papers and empty coffee cups, in a muted office beige and grey palette (illustration for: OpenCode Console Breach Exposes Third-Party AI A"
+},
 "openrouter-drops-3-inference-providers-after-months-of-prompt-theft": {
 "alt": "Research graphic: OpenRouter Drops 3 Inference Providers After Months of Prompt Theft"
+},
+"pingcap-source-theft-bluesky-phishing-and-opencode-breach-dominate": {
+"alt": "A cracked glass window of a developer's office, with coding books and a breached console in warm, natural light. (illustration for: PingCAP source theft, Bluesky phishing, and OpenCode breach dominate"
 },
 "plextrac-integrates-ai-validation-agent-to-automate-pentest-retests": {
 "alt": "a small friendly desktop robot assistant on a sunlit desk beside an open laptop and a potted plant (illustration for: PlexTrac Integrates AI Validation Agent to Automate Pentest Retests)"
@@ -541,6 +571,9 @@
 },
 "uk-unveils-800-million-cyber-and-ai-security-fund-amid-digital-sovereignty": {
 "alt": "Business graphic: UK Unveils $800 Million Cyber and AI Security Fund Amid Digital Sovereignty Push"
+},
+"us-bans-deepseek-from-federal-it-over-security-concerns": {
+"alt": "a federal courthouse hallway with marble floors and wooden benches, under fluorescent lighting (illustration for: US Bans DeepSeek From Federal IT Over Security Concerns)"
 },
 "us-cyber-job-postings-drop-26-as-ai-security-demand-surges": {
 "alt": "Security graphic: US Cyber Job Postings Drop 26% as AI Security Demand Surges"
