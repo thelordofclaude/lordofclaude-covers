@@ -203,6 +203,9 @@
 "critical-flaws-in-python-library-orjson-leave-millions-of-systems": {
 "alt": "Python graphic (vulnerability): Critical Flaws in Python Library orjson Leave Millions of Systems Vulnerable"
 },
+"critical-laravel-ai-sdk-patch-addresses-mcp-flaws": {
+"alt": "a plug and socket about to connect, with a small crack in the socket, in a muted industrial setting (illustration for: Critical Laravel AI SDK Patch Addresses MCP Flaws)"
+},
 "critical-veeam-and-codesys-flaws-lead-latest-security-updates": {
 "alt": "Industrial control panel with cracked glass, CODESYS runtime systems components, and robotic arms in a dark factory setting with muted blues (illustration for: Critical Veeam and CODESYS Flaws Lead La"
 },
@@ -239,6 +242,9 @@
 "european-commission-confirms-ai-assisted-attack-disrupted-key-services": {
 "alt": "European Commission headquarters at blue hour, with illuminated windows and a subtle EU flag, reflecting on wet pavement (illustration for: European Commission Confirms AI-Assisted Attack Disrupted Ke"
 },
+"expanding-the-cyber-verification-program": {
+"alt": "a robotic arm assembling a microchip in a semiconductor factory with natural light, warm colours, and depth (illustration for: Expanding the Cyber Verification Program)"
+},
 "experts-clarify-ai-discovered-encryption-attacks-and-pqc-plans": {
 "alt": "A lattice structure in a mathematics or materials science lab, with metallic or crystalline textures, earthy tones, and warm lighting. (illustration for: Experts Clarify AI-Discovered Encryption Attac"
 },
@@ -259,6 +265,9 @@
 },
 "federal-mcp-security-exposure": {
 "alt": "MCP graphic: Federal MCP Security Exposure"
+},
+"five-federal-mcp-servers-remain-unpatched-exposing-structural-security-gap": {
+"alt": "A close-up of a Model Context Protocol server's socket and plug, with a subtle gap between them, set against a warm, earthy-toned government (illustration for: Five Federal MCP Servers Remain Unpatche"
 },
 "former-openai-engineer-arrested-for-planting-hidden-recorder-in-san": {
 "alt": "A dimly lit executive conference room in a San Francisco office, with a hidden recorder on the table, surrounded by leather chairs and city  (illustration for: Former OpenAI Engineer Arrested for Plan"
@@ -347,6 +356,9 @@
 "malware-developers-weaponize-reverse-engineering-ai-tools": {
 "alt": "A banking counter with a masked ATM, a security camera, and a subtle crack in the glass. (illustration for: Malware Developers Weaponize Reverse Engineering AI Tools)"
 },
+"mcp-credential-leak-82000-files-1-in-8-exposed-2026": {
+"alt": "a filing cabinet with a hairline crack, open drawer, beige and grey tones (illustration for: MCP Credential Leak: 82,000 Files, 1 in 8 Exposed [2026])"
+},
 "mcp-server-protocol-breakthrough-transmutes-enterprise-ai-workloads": {
 "alt": "MCP graphic: MCP Server Protocol Breakthrough Transmutes Enterprise AI Workloads"
 },
@@ -358,6 +370,9 @@
 },
 "meta-muse-vulnerability-allowed-attackers-to-access-private-chats": {
 "alt": "Meta graphic (vulnerability): Meta Muse Vulnerability Allowed Attackers to Access Private Chats"
+},
+"meta-rushed-to-fix-muse-vm-escape-vulnerability-soon-before-launch": {
+"alt": "a glass Meta office building with a small, hairline crack in the facade, set against a natural daytime sky (illustration for: Meta Rushed to Fix Muse \u2018VM Escape' Vulnerability Soon Before Launch)"
 },
 "mi6-chief-warns-of-catastrophic-ai-risks-and-severe-cyber-disruption": {
 "alt": "A dimly lit cryptography lab with rows of computer equipment, a worker in the background, and a cityscape at dusk outside the window, in sha (illustration for: MI6 Chief Warns of Catastrophic AI Risks"
@@ -509,6 +524,9 @@
 "openrouter-drops-3-inference-providers-after-months-of-prompt-theft": {
 "alt": "Research graphic: OpenRouter Drops 3 Inference Providers After Months of Prompt Theft"
 },
+"oracles-iam-upgrade-fuels-ai-transformation-while-raising-new-security-stakes": {
+"alt": "Oracle headquarters entrance at blue hour, with illuminated glass doors, a subtle gap between them, and warm indoor lighting spilling out on (illustration for: Oracle\u2019s IAM Upgrade Fuels AI Transforma"
+},
 "palo-alto-networks-announces-acquisition-of-clutch-security": {
 "alt": "a lighthouse on a rocky coast sweeping its beam across a stormy turquoise sea at dusk (illustration for: Palo Alto Networks Announces Acquisition of Clutch Security)"
 },
@@ -527,6 +545,9 @@
 "react2keys-campaign-steals-50k-credentials-via-nextjs-vulnerability": {
 "alt": "Next.js graphic (data breach): React2Keys Campaign Steals 50k Credentials via Next.js Vulnerability"
 },
+"rustbased-suomirat-backdoor-deployed-via-clickfix-and-kongtuke-with": {
+"alt": "a compromised WordPress website on a desktop computer with a ClickFix overlay and a subtle crack on the screen, set against a warm beige bac (illustration for: RustBased SUOMIRAT Backdoor Deployed via"
+},
 "sakana-ai-details-homegrown-sawara-model-plans": {
 "alt": "A Japanese-style torii gate with a neural network-patterned base, set against a warm sunset background with cherry blossoms. (illustration for: Sakana AI Details Homegrown Sawara Model Plans)"
 },
@@ -539,6 +560,9 @@
 "security-leaders-plan-wider-ai-agent-autonomy-in-socs-over-next-year": {
 "alt": "AI Agents graphic: Security Leaders Plan Wider AI Agent Autonomy in SOCs Over Next Year"
 },
+"security-researchers-say-anthropics-mcp-protocol-puts-200000-servers-at-risk": {
+"alt": "a server room with 200,000 blinking server lights, a small crack in one server, muted industrial tones (illustration for: Security researchers say Anthropic's MCP protocol puts 200,000 servers at risk"
+},
 "sentinelone-uses-openai-daybreak-to-cut-malware-reversing-time": {
 "alt": "A malware sample in a petri dish, under a microscope, with a timer in the background, in a neutral laboratory setting with earthy tones. (illustration for: SentinelOne Uses OpenAI Daybreak to Cut Malw"
 },
@@ -550,6 +574,9 @@
 },
 "sony-and-umg-are-suing-suno-again": {
 "alt": "Prompt Injection graphic: Sony and UMG Escalate Legal Battle Against AI Music Generator Suno"
+},
+"south-korean-banks-were-likely-hacked-by-a-china-based-actor-with-an-ai-agent-crowdstrike-says": {
+"alt": "A South Korean bank's counter with a few customers, neutral tones, and a subtle gap between the counter and wall. (illustration for: South Korean banks were likely hacked by a China-based actor with a"
 },
 "state-sponsored-hackers-abuse-artex-ai-tool-to-target-systems": {
 "alt": "A Microsoft office building entrance with a subtle crack in the glass door, set against a natural stone facade and surrounded by lush greene (illustration for: State-Sponsored Hackers Abuse ARTEX AI T"
@@ -622,6 +649,12 @@
 },
 "varlock-joins-cloudflare-to-power-secrets-store-for-workers": {
 "alt": "Cloudflare graphic (ai coding): Varlock joins Cloudflare to power Secrets Store for Workers"
+},
+"wall-street-models-anthropic-revenue-above-1-trillion": {
+"alt": "Anthropic graphic (business): Wall Street Models Anthropic Revenue Above $1 Trillion"
+},
+"why-attack-path-analysis-could-stop-rogue-ai-agent-swarms": {
+"alt": "A swarm of industrial robots in a factory, with a few robots motionless or malfunctioning, set against a backdrop of warm yellow and grey to (illustration for: Why Attack Path Analysis Could Stop Rogu"
 },
 "world-mechanics-raises-30m-to-make-robot-ai-models-transparent": {
 "alt": "A humanoid robot in a factory workshop, with welding tools and mechanical parts, under blue-hour lighting with warm orange tones. (illustration for: World Mechanics raises $30M to make robot AI models"
