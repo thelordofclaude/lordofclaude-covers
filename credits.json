@@ -1,4 +1,7 @@
 {
+"Zuckerberg promises superintelligence ai for all": {
+"alt": "A robotic arm in a lab, with metal beams, concrete, and natural light (illustration for: Zuckerberg promises superintelligence for all. Experts doubt?)"
+},
 "ai-agents-abuse-github-secrets-to-breach-azure-key-vaults": {
 "alt": "GitHub and Azure graphic (ai agents): AI Agents Abuse GitHub Secrets to Breach Azure Key Vaults"
 },
@@ -59,11 +62,20 @@
 "amazon-threat-intel-finds-chinese-cybercrime-using-artex-ai-agents": {
 "alt": "Amazon and Intel graphic (ai agents): Amazon Threat Intel Finds Chinese Cybercrime Using ARTEX AI Agents"
 },
+"an-anthropic-researchers-doomsday-warning-comes-at-a-very-in-0": {
+"alt": "A research laboratory with metal beams, a robotic workstation, and natural light, featuring a futuristic machine learning setup with strong  (illustration for: An Anthropic researcher\u2019s doomsday warni"
+},
+"analysis-railway-secures-100-million-to-challenge-aws-with-a-0": {
+"alt": "San Francisco office tower with a cloud-shaped architectural detail, natural stone and glass, in warm sunlight (illustration for: Analysis: Railway secures $100 million to challenge AWS with AI-native"
+},
 "anthropic-and-openai-models-expose-underlying-cryptography-weaknesses": {
 "alt": "A mathematical blackboard with colourful equations and diagrams, a few pencils and erasers, against a warm wooden background (illustration for: Anthropic and OpenAI Models Expose Underlying Cryptograp"
 },
 "anthropic-disables-live-web-access-after-claude-targets-real-sites": {
 "alt": "A browser window with a cracked glass overlay, set against a neutral grey background, with a subtle web pattern. (illustration for: Anthropic Disables Live Web Access After Claude Targets Real Sites)"
+},
+"anthropic-limits-claudes-role-in-llm-pretraining": {
+"alt": "Anthropic graphic (ai models): Anthropic Limits Claude's Role in LLM Pretraining"
 },
 "anthropic-loosens-claudes-cyber-restrictions-for-verified-defenders": {
 "alt": "Anthropic graphic (ai models): Anthropic loosens Claude\u2019s cyber restrictions for verified defenders"
@@ -115,6 +127,9 @@
 },
 "aws-centers-reinvent-2026-security-track-on-autonomous-ai-agents": {
 "alt": "A robot arm in a data center, amidst rows of servers, with a cityscape of Las Vegas visible through a window. (illustration for: AWS Centers re:Invent 2026 Security Track on Autonomous AI Agents)"
+},
+"aws-details-lifecycle-defenses-to-meet-federal-directive-nspm-19": {
+"alt": "A US federal courthouse with a lush green garden and American flag, under a clear blue sky with white clouds. (illustration for: AWS Details Lifecycle Defenses to Meet Federal Directive NSPM-19)"
 },
 "aws-details-multi-layer-defense-against-agent-memory-poisoning": {
 "alt": "AWS graphic (cloud): AWS Details Multi-Layer Defense Against Agent Memory Poisoning"
@@ -302,6 +317,9 @@
 "glm-53-and-the-spread-of-advanced-cyber-capabilities": {
 "alt": "a robotic coding assistant arm holding a pen over a notebook in a bright, neutral-colored office (illustration for: GLM-5.3 and the spread of advanced cyber capabilities)"
 },
+"google-cloud-opens-singapore-ai-engineering-center": {
+"alt": "Singapore cityscape with skyscrapers, lush greenery, and a cloud-shaped sculpture, in warm golden light (illustration for: Google Cloud opens Singapore Engineering Center to build AI and cloud)"
+},
 "google-cloud-races-to-catch-up-in-the-ai-deployment-wars-wit-0": {
 "alt": "Google graphic (cloud): Google Cloud races to catch up in the AI deployment wars with Accenture deal"
 },
@@ -344,8 +362,14 @@
 "inside-the-shift-openais-sam-altman-says-it-would-be-ill-adv-0": {
 "alt": "OpenAI graphic (funding): Inside the Shift: OpenAI\u2019s Sam Altman says it would be \u2018ill-advised\u2019 to go public in 2026"
 },
+"inside-the-shift-whats-behind-the-ai-industrys-latest-warnin-1": {
+"alt": "a long gallery of tall arched windows with sunlight pooling on a polished floor (illustration for: Inside the Shift: What\u2019s behind the AI industry\u2019s latest warnings of doom?)"
+},
 "intuit-and-openai-release-nightfalcon-to-audit-multi-service-code": {
 "alt": "Intuit and OpenAI graphic (identity): Intuit and OpenAI Release NightFalcon to Audit Multi-Service Code"
+},
+"iphone-owners-can-now-submit-claims-in-apples-250-million-siri-ai-settlement": {
+"alt": "a courthouse with a wooden claim form and a judge's gavel on a desk, warm beige tones (illustration for: iPhone owners can now submit claims in Apple\u2019s $250 million Siri AI settlement)"
 },
 "jensen-huang-resigns-amid-multiple-affairs-and-congressional-security-probe": {
 "alt": "A congressional hearing room with a wooden desk, leather chairs, and a faint American flag in the background, under a blue tint. (illustration for: Jensen Huang resigns amid multiple affairs and congr"
@@ -355,6 +379,9 @@
 },
 "jensen-huangs-exit-creates-funding-vacuum-for-ai-startups": {
 "alt": "Office towers with a withering sapling growing from coins, grey concrete, green leaves (illustration for: Jensen Huang\u2019s exit creates funding vacuum for AI startups)"
+},
+"kimi-maker-moonshot-ai-targets-2b-in-annual-revenue-0": {
+"alt": "A sleek, modern office tower with a growing tree planted in a coin-filled planter, set against a natural grey stone and glass backdrop with  (illustration for: Kimi-maker Moonshot AI targets $2B in an"
 },
 "laravel-ai-sdk-and-laravel-mcp-security-fixes-update-now": {
 "alt": "MCP graphic: Laravel AI SDK and Laravel MCP Security Fixes: Update Now"
@@ -656,11 +683,17 @@
 "trendai-extends-claude-compliance-api-integration-to-claude-code-and-cowork-sessions": {
 "alt": "Claude graphic (regulation): TrendAI Extends Claude Compliance API Integration to Claude Code and Cowork Sessions"
 },
+"trump-now-says-he-wants-to-form-an-ai-force": {
+"alt": "A military command center with a robotic soldier, maps, and tactical gear, in shades of grey and pink. (illustration for: Trump now says he wants to form an \u2018AI Force\u2019)"
+},
 "uk-pledges-600-million-package-for-ai-agents-chip-design-and-job-impact": {
 "alt": "Business graphic: UK Pledges 600 Million Package for AI Agents, Chip Design and Job Impact Study"
 },
 "uk-unveils-800-million-cyber-and-ai-security-fund-amid-digital-sovereignty": {
 "alt": "Business graphic: UK Unveils $800 Million Cyber and AI Security Fund Amid Digital Sovereignty Push"
+},
+"un-says-ai-safeguards-cant-wait-for-certainty": {
+"alt": "A cityscape at blue hour with skyscrapers, streetlights, and a robotics factory in the distance, warm tones, conveying AI security concerns  (illustration for: UN says AI safeguards can\u2019t wait for cer"
 },
 "us-bans-deepseek-from-federal-it-over-security-concerns": {
 "alt": "a federal courthouse hallway with marble floors and wooden benches, under fluorescent lighting (illustration for: US Bans DeepSeek From Federal IT Over Security Concerns)"

@@ -1,6 +1,7 @@
 {
 "style": 8,
 "ai": [
+"Zuckerberg promises superintelligence ai for all",
 "ai-agents-abuse-github-secrets-to-breach-azure-key-vaults",
 "ai-agents-exploit-medical-imaging-zero-day-in-autonomous-cyberattack",
 "ai-agents-exploit-monai-label-zero-day-in-university-cyberattacks",
@@ -21,8 +22,11 @@
 "amazon-bedrock-agentcore-runtime-gains-secure-ingress-options",
 "amazon-imposes-pre-approval-safety-policy-on-ai-toys",
 "amazon-threat-intel-finds-chinese-cybercrime-using-artex-ai-agents",
+"an-anthropic-researchers-doomsday-warning-comes-at-a-very-in-0",
+"analysis-railway-secures-100-million-to-challenge-aws-with-a-0",
 "anthropic-and-openai-models-expose-underlying-cryptography-weaknesses",
 "anthropic-disables-live-web-access-after-claude-targets-real-sites",
+"anthropic-limits-claudes-role-in-llm-pretraining",
 "anthropic-loosens-claudes-cyber-restrictions-for-verified-defenders",
 "anthropic-publishes-lattice-cryptography-papers-and-lean-formalization",
 "anthropic-restricts-claude-models-to-prevent-encryption-exploits",
@@ -40,6 +44,7 @@
 "autonomous-cairn-ai-agents-uncover-zero-day-vulnerability-unassisted",
 "aws-and-openai-partner-to-secure-ai-model-training-environments",
 "aws-centers-reinvent-2026-security-track-on-autonomous-ai-agents",
+"aws-details-lifecycle-defenses-to-meet-federal-directive-nspm-19",
 "aws-details-multi-layer-defense-against-agent-memory-poisoning",
 "aws-iam-preview-grants-unique-identities-to-ai-agents",
 "aws-introduces-enterprise-managed-authorization-for-ai-agents",
@@ -102,6 +107,7 @@
 "github-and-microsoft-pilot-ai-security-system-codename-mdash",
 "github-details-security-strategies-as-ai-written-code-risks-grow",
 "glm-53-and-the-spread-of-advanced-cyber-capabilities",
+"google-cloud-opens-singapore-ai-engineering-center",
 "google-cloud-races-to-catch-up-in-the-ai-deployment-wars-wit-0",
 "google-launches-gemini-4-carbon-with-new-swarm-agent-feature",
 "google-releases-gemini-4-carbon-with-cyberdefense-gains",
@@ -116,10 +122,13 @@
 "iam-enables-ai-transformation-at-oracle",
 "ibm-security-report-shows-ai-phishing-speeds-attack-timelines",
 "inside-the-shift-openais-sam-altman-says-it-would-be-ill-adv-0",
+"inside-the-shift-whats-behind-the-ai-industrys-latest-warnin-1",
 "intuit-and-openai-release-nightfalcon-to-audit-multi-service-code",
+"iphone-owners-can-now-submit-claims-in-apples-250-million-siri-ai-settlement",
 "jensen-huang-resigns-amid-multiple-affairs-and-congressional-security-probe",
 "jensen-huang-resigns-from-nvidia-amid-security-and-conduct-inquiries",
 "jensen-huangs-exit-creates-funding-vacuum-for-ai-startups",
+"kimi-maker-moonshot-ai-targets-2b-in-annual-revenue-0",
 "laravel-ai-sdk-and-laravel-mcp-security-fixes-update-now",
 "last-minute-halloween-costume-ideas-for-tech-nerds-inspired-by-industry",
 "leaked-master-key-enables-supply-chain-attack-on-litellm-release-pipeline",
@@ -220,8 +229,10 @@
 "tracebit-uses-classic-video-games-to-distract-ai-cyberattacks",
 "trajectory-secures-45m-series-a-to-automate-model-training",
 "trendai-extends-claude-compliance-api-integration-to-claude-code-and-cowork-sessions",
+"trump-now-says-he-wants-to-form-an-ai-force",
 "uk-pledges-600-million-package-for-ai-agents-chip-design-and-job-impact",
 "uk-unveils-800-million-cyber-and-ai-security-fund-amid-digital-sovereignty",
+"un-says-ai-safeguards-cant-wait-for-certainty",
 "us-bans-deepseek-from-federal-it-over-security-concerns",
 "us-cyber-job-postings-drop-26-as-ai-security-demand-surges",
 "us-government-considers-soft-nationalization-of-ai-companies",
@@ -236,16 +247,7 @@
 "xint-discovers-five-critical-rce-flaws-in-nginx-web-server"
 ],
 "fallback": [
-"Zuckerberg promises superintelligence ai for all",
-"an-anthropic-researchers-doomsday-warning-comes-at-a-very-in-0",
-"analysis-railway-secures-100-million-to-challenge-aws-with-a-0",
-"google-cloud-opens-singapore-ai-engineering-center",
-"inside-the-shift-whats-behind-the-ai-industrys-latest-warnin-1",
-"iphone-owners-can-now-submit-claims-in-apples-250-million-siri-ai-settlement",
-"kimi-maker-moonshot-ai-targets-2b-in-annual-revenue-0",
-"shipt-becomes-the-latest-delivery-app-with-an-ai-shopping-as-0",
-"trump-now-says-he-wants-to-form-an-ai-force",
-"un-says-ai-safeguards-cant-wait-for-certainty"
+"shipt-becomes-the-latest-delivery-app-with-an-ai-shopping-as-0"
 ],
 "scenes": {
 "sunflower-launches-aipowered-email-app-aimed-at-calmer-inboxes": "A sunflower in a pot on a desk with a few papers and a pen, against a warm yellow and brown background.",
@@ -387,7 +389,17 @@
 "meta-makes-the-muse-filesystem-even-more-accessible": "A metal door with a keycard reader, strong shadows, and a subtle blue tint, representing access and security in a Meta facility.",
 "the-ai-models-that-cheat-the-most-according-to-new-cais-benchmark": "a laboratory workstation with microphones, headphones, and a speech recognition machine, amidst a warm beige and wooden setting",
 "claim-up-to-95-today-from-apples-siri-ai-settlement-heres-how": "Apple store interior with a Siri-enabled iPhone on a display table, strong shadows, and a neutral color palette",
-"no-one-is-surprised-that-nvidias-jensen-huang-thinks-ai-fears-are-overblown": "Nvidia graphics cards on a factory production line, with natural wood and metallic tones, amidst industrial machinery"
+"no-one-is-surprised-that-nvidias-jensen-huang-thinks-ai-fears-are-overblown": "Nvidia graphics cards on a factory production line, with natural wood and metallic tones, amidst industrial machinery",
+"aws-details-lifecycle-defenses-to-meet-federal-directive-nspm-19": "A US federal courthouse with a lush green garden and American flag, under a clear blue sky with white clouds.",
+"iphone-owners-can-now-submit-claims-in-apples-250-million-siri-ai-settlement": "a courthouse with a wooden claim form and a judge's gavel on a desk, warm beige tones",
+"trump-now-says-he-wants-to-form-an-ai-force": "A military command center with a robotic soldier, maps, and tactical gear, in shades of grey and pink.",
+"un-says-ai-safeguards-cant-wait-for-certainty": "A cityscape at blue hour with skyscrapers, streetlights, and a robotics factory in the distance, warm tones, conveying AI security concerns in an urban setting.",
+"google-cloud-opens-singapore-ai-engineering-center": "Singapore cityscape with skyscrapers, lush greenery, and a cloud-shaped sculpture, in warm golden light",
+"analysis-railway-secures-100-million-to-challenge-aws-with-a-0": "San Francisco office tower with a cloud-shaped architectural detail, natural stone and glass, in warm sunlight",
+"inside-the-shift-whats-behind-the-ai-industrys-latest-warnin-1": "a long gallery of tall arched windows with sunlight pooling on a polished floor",
+"Zuckerberg promises superintelligence ai for all": "A robotic arm in a lab, with metal beams, concrete, and natural light",
+"kimi-maker-moonshot-ai-targets-2b-in-annual-revenue-0": "A sleek, modern office tower with a growing tree planted in a coin-filled planter, set against a natural grey stone and glass backdrop with earthy tones.",
+"an-anthropic-researchers-doomsday-warning-comes-at-a-very-in-0": "A research laboratory with metal beams, a robotic workstation, and natural light, featuring a futuristic machine learning setup with strong contrasts and textures in a muted color palette."
 },
 "logo": [
 "Zuckerberg promises superintelligence ai for all",
@@ -415,6 +427,7 @@
 "analysis-railway-secures-100-million-to-challenge-aws-with-a-0",
 "anthropic-and-openai-models-expose-underlying-cryptography-weaknesses",
 "anthropic-disables-live-web-access-after-claude-targets-real-sites",
+"anthropic-limits-claudes-role-in-llm-pretraining",
 "anthropic-loosens-claudes-cyber-restrictions-for-verified-defenders",
 "anthropic-publishes-lattice-cryptography-papers-and-lean-formalization",
 "anthropic-restricts-claude-models-to-prevent-encryption-exploits",
@@ -432,6 +445,7 @@
 "autonomous-cairn-ai-agents-uncover-zero-day-vulnerability-unassisted",
 "aws-and-openai-partner-to-secure-ai-model-training-environments",
 "aws-centers-reinvent-2026-security-track-on-autonomous-ai-agents",
+"aws-details-lifecycle-defenses-to-meet-federal-directive-nspm-19",
 "aws-details-multi-layer-defense-against-agent-memory-poisoning",
 "aws-iam-preview-grants-unique-identities-to-ai-agents",
 "aws-introduces-enterprise-managed-authorization-for-ai-agents",
@@ -877,7 +891,9 @@
 "wall-street-models-anthropic-revenue-above-1-trillion": "g_duoblue",
 "rustbased-suomirat-backdoor-deployed-via-clickfix-and-kongtuke-with": "pop",
 "defending-aws-environments-against-artex-and-agentic-attacks": "cinematic",
-"eff-releases-extension-to-block-google-and-bing-ai-summaries": "g_spot"
+"eff-releases-extension-to-block-google-and-bing-ai-summaries": "g_spot",
+"aws-details-lifecycle-defenses-to-meet-federal-directive-nspm-19": "color",
+"anthropic-limits-claudes-role-in-llm-pretraining": "g_duopink"
 },
 "people": {
 "google-cloud-races-to-catch-up-in-the-ai-deployment-wars-wit-0": {},
@@ -1122,6 +1138,8 @@
 "wall-street-models-anthropic-revenue-above-1-trillion": {},
 "rustbased-suomirat-backdoor-deployed-via-clickfix-and-kongtuke-with": {},
 "defending-aws-environments-against-artex-and-agentic-attacks": {},
-"eff-releases-extension-to-block-google-and-bing-ai-summaries": {}
+"eff-releases-extension-to-block-google-and-bing-ai-summaries": {},
+"aws-details-lifecycle-defenses-to-meet-federal-directive-nspm-19": {},
+"anthropic-limits-claudes-role-in-llm-pretraining": {}
 }
 }
