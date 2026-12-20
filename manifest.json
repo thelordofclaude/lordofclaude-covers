@@ -24,6 +24,7 @@
 "amazon-threat-intel-finds-chinese-cybercrime-using-artex-ai-agents",
 "an-anthropic-researchers-doomsday-warning-comes-at-a-very-in-0",
 "analysis-railway-secures-100-million-to-challenge-aws-with-a-0",
+"andreessen-horowitz-partner-martin-casado-dismisses-ai-security-fears",
 "anthropic-and-openai-models-expose-underlying-cryptography-weaknesses",
 "anthropic-disables-live-web-access-after-claude-targets-real-sites",
 "anthropic-limits-claudes-role-in-llm-pretraining",
@@ -90,6 +91,7 @@
 "doordash-hit-by-november-cyberattack-using-automated-ai-tools",
 "drupal-core-cve2026132165-fail2install-exploited-after-anthropic-scan",
 "eff-releases-extension-to-block-google-and-bing-ai-summaries",
+"epic-games-coo-sparks-debate-over-ai-and-video-game-development",
 "eu-ai-act-enforcement-schedule-and-japan-framework-clarified",
 "eu-proposes-quantum-act-and-sovereign-fund-to-scale-deep-tech",
 "european-commission-confirms-ai-assisted-attack-disrupted-key-services",
@@ -402,7 +404,9 @@
 "kimi-maker-moonshot-ai-targets-2b-in-annual-revenue-0": "A sleek, modern office tower with a growing tree planted in a coin-filled planter, set against a natural grey stone and glass backdrop with earthy tones.",
 "an-anthropic-researchers-doomsday-warning-comes-at-a-very-in-0": "A research laboratory with metal beams, a robotic workstation, and natural light, featuring a futuristic machine learning setup with strong contrasts and textures in a muted color palette.",
 "chatgpt-skydive-voice-control-launches-on-windows": "A parachute deployment sequence in a clear sky with a Windows laptop attached to the harness, against a natural blue and white colour palette.",
-"shipt-becomes-the-latest-delivery-app-with-an-ai-shopping-as-0": "A grocery cart filled with colorful food and drinks, set in a stadium's concession stand with natural light and vibrant team colors."
+"shipt-becomes-the-latest-delivery-app-with-an-ai-shopping-as-0": "A grocery cart filled with colorful food and drinks, set in a stadium's concession stand with natural light and vibrant team colors.",
+"andreessen-horowitz-partner-martin-casado-dismisses-ai-security-fears": "A cityscape at blue hour with office towers, a subtle grid of window lights, and a hint of purple sky, symbolizing the AI security industry",
+"epic-games-coo-sparks-debate-over-ai-and-video-game-development": "A video game development workstation with a 3D model of a cityscape, a partially built virtual environment, and a robotic arm holding a game controller, in shades of gray and blue."
 },
 "logo": [
 "Zuckerberg promises superintelligence ai for all",
@@ -428,6 +432,7 @@
 "amazon-threat-intel-finds-chinese-cybercrime-using-artex-ai-agents",
 "an-anthropic-researchers-doomsday-warning-comes-at-a-very-in-0",
 "analysis-railway-secures-100-million-to-challenge-aws-with-a-0",
+"andreessen-horowitz-partner-martin-casado-dismisses-ai-security-fears",
 "anthropic-and-openai-models-expose-underlying-cryptography-weaknesses",
 "anthropic-disables-live-web-access-after-claude-targets-real-sites",
 "anthropic-limits-claudes-role-in-llm-pretraining",
@@ -494,6 +499,7 @@
 "doordash-hit-by-november-cyberattack-using-automated-ai-tools",
 "drupal-core-cve2026132165-fail2install-exploited-after-anthropic-scan",
 "eff-releases-extension-to-block-google-and-bing-ai-summaries",
+"epic-games-coo-sparks-debate-over-ai-and-video-game-development",
 "eu-ai-act-enforcement-schedule-and-japan-framework-clarified",
 "eu-proposes-quantum-act-and-sovereign-fund-to-scale-deep-tech",
 "european-commission-confirms-ai-assisted-attack-disrupted-key-services",
@@ -900,7 +906,9 @@
 "aws-details-lifecycle-defenses-to-meet-federal-directive-nspm-19": "color",
 "anthropic-limits-claudes-role-in-llm-pretraining": "g_duopink",
 "chatgpt-skydive-voice-control-launches-on-windows": "pop",
-"critical-litellm-proxy-flaws-enable-admin-takeover": "g_concept"
+"critical-litellm-proxy-flaws-enable-admin-takeover": "g_concept",
+"epic-games-coo-sparks-debate-over-ai-and-video-game-development": "duo_blue",
+"andreessen-horowitz-partner-martin-casado-dismisses-ai-security-fears": "cinematic"
 },
 "people": {
 "google-cloud-races-to-catch-up-in-the-ai-deployment-wars-wit-0": {},
@@ -1149,6 +1157,8 @@
 "aws-details-lifecycle-defenses-to-meet-federal-directive-nspm-19": {},
 "anthropic-limits-claudes-role-in-llm-pretraining": {},
 "chatgpt-skydive-voice-control-launches-on-windows": {},
-"critical-litellm-proxy-flaws-enable-admin-takeover": {}
+"critical-litellm-proxy-flaws-enable-admin-takeover": {},
+"epic-games-coo-sparks-debate-over-ai-and-video-game-development": {},
+"andreessen-horowitz-partner-martin-casado-dismisses-ai-security-fears": {}
 }
 }
