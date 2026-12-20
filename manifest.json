@@ -61,6 +61,7 @@
 "can-john-ternus-find-apples-next-big-thing",
 "canva-unveils-cora-ai-assistant-to-cut-costs-after-layoffs",
 "chainalysis-discloses-intrusion-driven-by-offensive-agentic-ai",
+"chatgpt-skydive-voice-control-launches-on-windows",
 "chipmakers-thrive-as-ai-labs-resume-frontier-training",
 "cisa-warns-of-numerous-ai-attacks-on-us-infrastructure",
 "cisco-open-sources-quarry-to-detect-multistep-ai-agent-attacks",
@@ -77,6 +78,7 @@
 "cognition-adds-zellic-to-ai-security-portfolio-amid-rising-cyber-threats",
 "critical-flaws-in-python-library-orjson-leave-millions-of-systems",
 "critical-laravel-ai-sdk-patch-addresses-mcp-flaws",
+"critical-litellm-proxy-flaws-enable-admin-takeover",
 "critical-veeam-and-codesys-flaws-lead-latest-security-updates",
 "crowdstrike-buys-zscaler-for-439b-as-nginx-flaws-emerge",
 "cybersecurity-ma-surges-as-37-deals-close-in-october-2026",
@@ -209,6 +211,7 @@
 "security-researchers-say-anthropics-mcp-protocol-puts-200000-servers-at-risk",
 "sentinelone-uses-openai-daybreak-to-cut-malware-reversing-time",
 "shared-chatgpt-links-exposed-private-conversations-and-session-access",
+"shipt-becomes-the-latest-delivery-app-with-an-ai-shopping-as-0",
 "signal-restricts-mobile-screenshots-to-block-os-level-ai-agents",
 "sony-and-umg-are-suing-suno-again",
 "south-korean-banks-were-likely-hacked-by-a-china-based-actor-with-an-ai-agent-crowdstrike-says",
@@ -246,9 +249,7 @@
 "xbow-uses-gpt-56-sol-to-build-250k-chrome-exploit-in-six-days",
 "xint-discovers-five-critical-rce-flaws-in-nginx-web-server"
 ],
-"fallback": [
-"shipt-becomes-the-latest-delivery-app-with-an-ai-shopping-as-0"
-],
+"fallback": [],
 "scenes": {
 "sunflower-launches-aipowered-email-app-aimed-at-calmer-inboxes": "A sunflower in a pot on a desk with a few papers and a pen, against a warm yellow and brown background.",
 "world-mechanics-raises-30m-to-make-robot-ai-models-transparent": "A humanoid robot in a factory workshop, with welding tools and mechanical parts, under blue-hour lighting with warm orange tones.",
@@ -399,7 +400,9 @@
 "inside-the-shift-whats-behind-the-ai-industrys-latest-warnin-1": "a long gallery of tall arched windows with sunlight pooling on a polished floor",
 "Zuckerberg promises superintelligence ai for all": "A robotic arm in a lab, with metal beams, concrete, and natural light",
 "kimi-maker-moonshot-ai-targets-2b-in-annual-revenue-0": "A sleek, modern office tower with a growing tree planted in a coin-filled planter, set against a natural grey stone and glass backdrop with earthy tones.",
-"an-anthropic-researchers-doomsday-warning-comes-at-a-very-in-0": "A research laboratory with metal beams, a robotic workstation, and natural light, featuring a futuristic machine learning setup with strong contrasts and textures in a muted color palette."
+"an-anthropic-researchers-doomsday-warning-comes-at-a-very-in-0": "A research laboratory with metal beams, a robotic workstation, and natural light, featuring a futuristic machine learning setup with strong contrasts and textures in a muted color palette.",
+"chatgpt-skydive-voice-control-launches-on-windows": "A parachute deployment sequence in a clear sky with a Windows laptop attached to the harness, against a natural blue and white colour palette.",
+"shipt-becomes-the-latest-delivery-app-with-an-ai-shopping-as-0": "A grocery cart filled with colorful food and drinks, set in a stadium's concession stand with natural light and vibrant team colors."
 },
 "logo": [
 "Zuckerberg promises superintelligence ai for all",
@@ -462,6 +465,7 @@
 "can-john-ternus-find-apples-next-big-thing",
 "canva-unveils-cora-ai-assistant-to-cut-costs-after-layoffs",
 "chainalysis-discloses-intrusion-driven-by-offensive-agentic-ai",
+"chatgpt-skydive-voice-control-launches-on-windows",
 "chipmakers-thrive-as-ai-labs-resume-frontier-training",
 "cisa-warns-of-numerous-ai-attacks-on-us-infrastructure",
 "cisco-open-sources-quarry-to-detect-multistep-ai-agent-attacks",
@@ -478,6 +482,7 @@
 "cognition-adds-zellic-to-ai-security-portfolio-amid-rising-cyber-threats",
 "critical-flaws-in-python-library-orjson-leave-millions-of-systems",
 "critical-laravel-ai-sdk-patch-addresses-mcp-flaws",
+"critical-litellm-proxy-flaws-enable-admin-takeover",
 "critical-veeam-and-codesys-flaws-lead-latest-security-updates",
 "crowdstrike-buys-zscaler-for-439b-as-nginx-flaws-emerge",
 "cybersecurity-ma-surges-as-37-deals-close-in-october-2026",
@@ -893,7 +898,9 @@
 "defending-aws-environments-against-artex-and-agentic-attacks": "cinematic",
 "eff-releases-extension-to-block-google-and-bing-ai-summaries": "g_spot",
 "aws-details-lifecycle-defenses-to-meet-federal-directive-nspm-19": "color",
-"anthropic-limits-claudes-role-in-llm-pretraining": "g_duopink"
+"anthropic-limits-claudes-role-in-llm-pretraining": "g_duopink",
+"chatgpt-skydive-voice-control-launches-on-windows": "pop",
+"critical-litellm-proxy-flaws-enable-admin-takeover": "g_concept"
 },
 "people": {
 "google-cloud-races-to-catch-up-in-the-ai-deployment-wars-wit-0": {},
@@ -1140,6 +1147,8 @@
 "defending-aws-environments-against-artex-and-agentic-attacks": {},
 "eff-releases-extension-to-block-google-and-bing-ai-summaries": {},
 "aws-details-lifecycle-defenses-to-meet-federal-directive-nspm-19": {},
-"anthropic-limits-claudes-role-in-llm-pretraining": {}
+"anthropic-limits-claudes-role-in-llm-pretraining": {},
+"chatgpt-skydive-voice-control-launches-on-windows": {},
+"critical-litellm-proxy-flaws-enable-admin-takeover": {}
 }
 }
