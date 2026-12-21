@@ -120,6 +120,7 @@
 "grand-theft-auto-vi-and-the-limits-of-ai-efficiency",
 "grok-build-coding-agent-leaks-confidential-data-and-spacexsi-secrets",
 "gtig-details-escalation-in-autonomous-agentic-cyber-attacks",
+"how-ai-accelerated-vulnerability-discovery-and-cybersecurity-speed",
 "how-oracles-new-iam-layer-is-accelerating-secure-ai-transformation",
 "how-to-contain-misbehaving-ai-agents-in-production-systems",
 "hundreds-of-exposed-artex-ai-hacking-tools-found-online",
@@ -147,6 +148,7 @@
 "meta-muse-vulnerability-allowed-attackers-to-access-private-chats",
 "meta-rushed-to-fix-muse-vm-escape-vulnerability-soon-before-launch",
 "mi6-chief-warns-of-catastrophic-ai-risks-and-severe-cyber-disruption",
+"microsoft-365-spoofing-flaw-oracle-24shell-bug-wechat-zeroclick-exploit",
 "microsoft-and-nvidia-publish-enterprise-open-weight-ai-risk-guide",
 "microsoft-debuts-execution-containers-and-agent-security-tools",
 "microsoft-earns-top-rating-in-kuppingercole-ai-spm-2026-leadership-report",
@@ -406,7 +408,8 @@
 "chatgpt-skydive-voice-control-launches-on-windows": "A parachute deployment sequence in a clear sky with a Windows laptop attached to the harness, against a natural blue and white colour palette.",
 "shipt-becomes-the-latest-delivery-app-with-an-ai-shopping-as-0": "A grocery cart filled with colorful food and drinks, set in a stadium's concession stand with natural light and vibrant team colors.",
 "andreessen-horowitz-partner-martin-casado-dismisses-ai-security-fears": "A cityscape at blue hour with office towers, a subtle grid of window lights, and a hint of purple sky, symbolizing the AI security industry",
-"epic-games-coo-sparks-debate-over-ai-and-video-game-development": "A video game development workstation with a 3D model of a cityscape, a partially built virtual environment, and a robotic arm holding a game controller, in shades of gray and blue."
+"epic-games-coo-sparks-debate-over-ai-and-video-game-development": "A video game development workstation with a 3D model of a cityscape, a partially built virtual environment, and a robotic arm holding a game controller, in shades of gray and blue.",
+"how-ai-accelerated-vulnerability-discovery-and-cybersecurity-speed": "a cracked glass pane with a small beetle on a microchip, earthy tones"
 },
 "logo": [
 "Zuckerberg promises superintelligence ai for all",
@@ -528,6 +531,7 @@
 "grand-theft-auto-vi-and-the-limits-of-ai-efficiency",
 "grok-build-coding-agent-leaks-confidential-data-and-spacexsi-secrets",
 "gtig-details-escalation-in-autonomous-agentic-cyber-attacks",
+"how-ai-accelerated-vulnerability-discovery-and-cybersecurity-speed",
 "how-oracles-new-iam-layer-is-accelerating-secure-ai-transformation",
 "how-to-contain-misbehaving-ai-agents-in-production-systems",
 "hundreds-of-exposed-artex-ai-hacking-tools-found-online",
@@ -555,6 +559,7 @@
 "meta-muse-vulnerability-allowed-attackers-to-access-private-chats",
 "meta-rushed-to-fix-muse-vm-escape-vulnerability-soon-before-launch",
 "mi6-chief-warns-of-catastrophic-ai-risks-and-severe-cyber-disruption",
+"microsoft-365-spoofing-flaw-oracle-24shell-bug-wechat-zeroclick-exploit",
 "microsoft-and-nvidia-publish-enterprise-open-weight-ai-risk-guide",
 "microsoft-debuts-execution-containers-and-agent-security-tools",
 "microsoft-earns-top-rating-in-kuppingercole-ai-spm-2026-leadership-report",
@@ -908,7 +913,9 @@
 "chatgpt-skydive-voice-control-launches-on-windows": "pop",
 "critical-litellm-proxy-flaws-enable-admin-takeover": "g_concept",
 "epic-games-coo-sparks-debate-over-ai-and-video-game-development": "duo_blue",
-"andreessen-horowitz-partner-martin-casado-dismisses-ai-security-fears": "cinematic"
+"andreessen-horowitz-partner-martin-casado-dismisses-ai-security-fears": "cinematic",
+"microsoft-365-spoofing-flaw-oracle-24shell-bug-wechat-zeroclick-exploit": "g_duo",
+"how-ai-accelerated-vulnerability-discovery-and-cybersecurity-speed": "pop"
 },
 "people": {
 "google-cloud-races-to-catch-up-in-the-ai-deployment-wars-wit-0": {},
@@ -1159,6 +1166,8 @@
 "chatgpt-skydive-voice-control-launches-on-windows": {},
 "critical-litellm-proxy-flaws-enable-admin-takeover": {},
 "epic-games-coo-sparks-debate-over-ai-and-video-game-development": {},
-"andreessen-horowitz-partner-martin-casado-dismisses-ai-security-fears": {}
+"andreessen-horowitz-partner-martin-casado-dismisses-ai-security-fears": {},
+"microsoft-365-spoofing-flaw-oracle-24shell-bug-wechat-zeroclick-exploit": {},
+"how-ai-accelerated-vulnerability-discovery-and-cybersecurity-speed": {}
 }
 }
