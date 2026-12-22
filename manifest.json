@@ -26,6 +26,7 @@
 "analysis-railway-secures-100-million-to-challenge-aws-with-a-0",
 "andreessen-horowitz-partner-martin-casado-dismisses-ai-security-fears",
 "anthropic-and-openai-models-expose-underlying-cryptography-weaknesses",
+"anthropic-and-openai-unveil-frontier-ai-models-with-offensive-cyber",
 "anthropic-disables-live-web-access-after-claude-targets-real-sites",
 "anthropic-limits-claudes-role-in-llm-pretraining",
 "anthropic-loosens-claudes-cyber-restrictions-for-verified-defenders",
@@ -195,6 +196,7 @@
 "openai-pauses-training-of-its-most-capable-models",
 "openai-proposes-limits-and-standards-for-superintelligence",
 "openai-raises-11-billion-valuation-hits-125-trillion-amid-market-turbulence",
+"openai-releases-gpt-62-cyber-to-patch-binary-flaws-without-source-code",
 "openai-shifts-frontier-model-training-to-offline-cached-web-environment",
 "openai-teams-up-with-polands-nask-on-ai-safety-and-security",
 "openai-tightens-frontier-model-training-after-dns-sandbox-escape",
@@ -412,7 +414,8 @@
 "andreessen-horowitz-partner-martin-casado-dismisses-ai-security-fears": "A cityscape at blue hour with office towers, a subtle grid of window lights, and a hint of purple sky, symbolizing the AI security industry",
 "epic-games-coo-sparks-debate-over-ai-and-video-game-development": "A video game development workstation with a 3D model of a cityscape, a partially built virtual environment, and a robotic arm holding a game controller, in shades of gray and blue.",
 "how-ai-accelerated-vulnerability-discovery-and-cybersecurity-speed": "a cracked glass pane with a small beetle on a microchip, earthy tones",
-"openai-introduces-gpt-62-cyber-for-autonomous-exploits": "a software testing laboratory with a row of computers, a vulnerability scanner, and a warm colour palette of wooden workbenches"
+"openai-introduces-gpt-62-cyber-for-autonomous-exploits": "a software testing laboratory with a row of computers, a vulnerability scanner, and a warm colour palette of wooden workbenches",
+"openai-releases-gpt-62-cyber-to-patch-binary-flaws-without-source-code": "A microchip with a small, hairline crack, on a worn, metallic workbench with scattered circuit boards and a neutral, grey-brown colour palette."
 },
 "logo": [
 "Zuckerberg promises superintelligence ai for all",
@@ -440,6 +443,7 @@
 "analysis-railway-secures-100-million-to-challenge-aws-with-a-0",
 "andreessen-horowitz-partner-martin-casado-dismisses-ai-security-fears",
 "anthropic-and-openai-models-expose-underlying-cryptography-weaknesses",
+"anthropic-and-openai-unveil-frontier-ai-models-with-offensive-cyber",
 "anthropic-disables-live-web-access-after-claude-targets-real-sites",
 "anthropic-limits-claudes-role-in-llm-pretraining",
 "anthropic-loosens-claudes-cyber-restrictions-for-verified-defenders",
@@ -609,6 +613,7 @@
 "openai-pauses-training-of-its-most-capable-models",
 "openai-proposes-limits-and-standards-for-superintelligence",
 "openai-raises-11-billion-valuation-hits-125-trillion-amid-market-turbulence",
+"openai-releases-gpt-62-cyber-to-patch-binary-flaws-without-source-code",
 "openai-shifts-frontier-model-training-to-offline-cached-web-environment",
 "openai-teams-up-with-polands-nask-on-ai-safety-and-security",
 "openai-tightens-frontier-model-training-after-dns-sandbox-escape",
@@ -922,7 +927,9 @@
 "microsoft-365-spoofing-flaw-oracle-24shell-bug-wechat-zeroclick-exploit": "g_duo",
 "how-ai-accelerated-vulnerability-discovery-and-cybersecurity-speed": "pop",
 "defending-against-cyberstrikeai-and-agentic-offensive-frameworks": "g_duopink",
-"openai-introduces-gpt-62-cyber-for-autonomous-exploits": "color"
+"openai-introduces-gpt-62-cyber-for-autonomous-exploits": "color",
+"openai-releases-gpt-62-cyber-to-patch-binary-flaws-without-source-code": "realistic",
+"anthropic-and-openai-unveil-frontier-ai-models-with-offensive-cyber": "g_duo"
 },
 "people": {
 "google-cloud-races-to-catch-up-in-the-ai-deployment-wars-wit-0": {},
@@ -1177,6 +1184,8 @@
 "microsoft-365-spoofing-flaw-oracle-24shell-bug-wechat-zeroclick-exploit": {},
 "how-ai-accelerated-vulnerability-discovery-and-cybersecurity-speed": {},
 "defending-against-cyberstrikeai-and-agentic-offensive-frameworks": {},
-"openai-introduces-gpt-62-cyber-for-autonomous-exploits": {}
+"openai-introduces-gpt-62-cyber-for-autonomous-exploits": {},
+"openai-releases-gpt-62-cyber-to-patch-binary-flaws-without-source-code": {},
+"anthropic-and-openai-unveil-frontier-ai-models-with-offensive-cyber": {}
 }
 }
