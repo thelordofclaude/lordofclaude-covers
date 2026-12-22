@@ -84,6 +84,7 @@
 "crowdstrike-buys-zscaler-for-439b-as-nginx-flaws-emerge",
 "cybersecurity-ma-surges-as-37-deals-close-in-october-2026",
 "defenders-face-artex-an-ai-penetration-testing-framework",
+"defending-against-cyberstrikeai-and-agentic-offensive-frameworks",
 "defending-aws-environments-against-artex-and-agentic-attacks",
 "deutz-update-compromised-in-attack-using-agentic-framework",
 "device-code-phishing-can-hijack-github-copilot-cli-sessions",
@@ -186,6 +187,7 @@
 "openai-fires-three-safety-researchers-in-information-dispute",
 "openai-hires-sonder-founder-in-acquihire-of-ai-travel-startup-odessia",
 "openai-hits-125-trillion-valuation-as-anthropic-prepares-ipo",
+"openai-introduces-gpt-62-cyber-for-autonomous-exploits",
 "openai-launches-chatgpt-wallet-to-let-dots-agents-buy-products",
 "openai-launches-gpt-6-cyber-after-ai-uncovers-81-firefox-and-948-linux",
 "openai-launches-gpt-6-cyber-model-that-finds-flaws-within-limits",
@@ -409,7 +411,8 @@
 "shipt-becomes-the-latest-delivery-app-with-an-ai-shopping-as-0": "A grocery cart filled with colorful food and drinks, set in a stadium's concession stand with natural light and vibrant team colors.",
 "andreessen-horowitz-partner-martin-casado-dismisses-ai-security-fears": "A cityscape at blue hour with office towers, a subtle grid of window lights, and a hint of purple sky, symbolizing the AI security industry",
 "epic-games-coo-sparks-debate-over-ai-and-video-game-development": "A video game development workstation with a 3D model of a cityscape, a partially built virtual environment, and a robotic arm holding a game controller, in shades of gray and blue.",
-"how-ai-accelerated-vulnerability-discovery-and-cybersecurity-speed": "a cracked glass pane with a small beetle on a microchip, earthy tones"
+"how-ai-accelerated-vulnerability-discovery-and-cybersecurity-speed": "a cracked glass pane with a small beetle on a microchip, earthy tones",
+"openai-introduces-gpt-62-cyber-for-autonomous-exploits": "a software testing laboratory with a row of computers, a vulnerability scanner, and a warm colour palette of wooden workbenches"
 },
 "logo": [
 "Zuckerberg promises superintelligence ai for all",
@@ -495,6 +498,7 @@
 "crowdstrike-buys-zscaler-for-439b-as-nginx-flaws-emerge",
 "cybersecurity-ma-surges-as-37-deals-close-in-october-2026",
 "defenders-face-artex-an-ai-penetration-testing-framework",
+"defending-against-cyberstrikeai-and-agentic-offensive-frameworks",
 "defending-aws-environments-against-artex-and-agentic-attacks",
 "deutz-update-compromised-in-attack-using-agentic-framework",
 "device-code-phishing-can-hijack-github-copilot-cli-sessions",
@@ -597,6 +601,7 @@
 "openai-fires-three-safety-researchers-in-information-dispute",
 "openai-hires-sonder-founder-in-acquihire-of-ai-travel-startup-odessia",
 "openai-hits-125-trillion-valuation-as-anthropic-prepares-ipo",
+"openai-introduces-gpt-62-cyber-for-autonomous-exploits",
 "openai-launches-chatgpt-wallet-to-let-dots-agents-buy-products",
 "openai-launches-gpt-6-cyber-after-ai-uncovers-81-firefox-and-948-linux",
 "openai-launches-gpt-6-cyber-model-that-finds-flaws-within-limits",
@@ -915,7 +920,9 @@
 "epic-games-coo-sparks-debate-over-ai-and-video-game-development": "duo_blue",
 "andreessen-horowitz-partner-martin-casado-dismisses-ai-security-fears": "cinematic",
 "microsoft-365-spoofing-flaw-oracle-24shell-bug-wechat-zeroclick-exploit": "g_duo",
-"how-ai-accelerated-vulnerability-discovery-and-cybersecurity-speed": "pop"
+"how-ai-accelerated-vulnerability-discovery-and-cybersecurity-speed": "pop",
+"defending-against-cyberstrikeai-and-agentic-offensive-frameworks": "g_duopink",
+"openai-introduces-gpt-62-cyber-for-autonomous-exploits": "color"
 },
 "people": {
 "google-cloud-races-to-catch-up-in-the-ai-deployment-wars-wit-0": {},
@@ -1168,6 +1175,8 @@
 "epic-games-coo-sparks-debate-over-ai-and-video-game-development": {},
 "andreessen-horowitz-partner-martin-casado-dismisses-ai-security-fears": {},
 "microsoft-365-spoofing-flaw-oracle-24shell-bug-wechat-zeroclick-exploit": {},
-"how-ai-accelerated-vulnerability-discovery-and-cybersecurity-speed": {}
+"how-ai-accelerated-vulnerability-discovery-and-cybersecurity-speed": {},
+"defending-against-cyberstrikeai-and-agentic-offensive-frameworks": {},
+"openai-introduces-gpt-62-cyber-for-autonomous-exploits": {}
 }
 }
