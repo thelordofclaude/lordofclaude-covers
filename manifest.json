@@ -45,6 +45,7 @@
 "apple-updates-homeview-software-273-with-third-party-ai-apps",
 "artex-ai-framework-used-by-storm-3358-in-financial-sector-attacks",
 "atlassian-data-center-flaw-exploited-hours-after-disclosure",
+"australia-takes-government-portals-offline-amid-rising-cyber-threats",
 "autonomous-cairn-ai-agents-uncover-zero-day-vulnerability-unassisted",
 "aws-and-openai-partner-to-secure-ai-model-training-environments",
 "aws-centers-reinvent-2026-security-track-on-autonomous-ai-agents",
@@ -104,6 +105,7 @@
 "expanding-the-cyber-verification-program",
 "experts-clarify-ai-discovered-encryption-attacks-and-pqc-plans",
 "exposed-artex-ai-hacking-consoles-surface-across-1465-hosts",
+"exposed-attacker-servers-reveal-ai-agent-cyberattacks",
 "fake-ai-domains-deploy-clickfix-lures-net-guard-malware-and-search",
 "fake-claude-and-chatgpt-lures-target-corporate-developers",
 "fake-mcp-servers-on-github-target-claude-and-cursor-users",
@@ -425,7 +427,8 @@
 "cloudflare-warns-of-ai-driven-attacks-on-nonproduction-sites-and-offers": "a preview website on a laptop in a development office with strong shadows and a pink-tinted desk lamp",
 "cloudflare-unveils-autonomous-waf-to-block-agentic-scanners": "a cityscape at blue hour with a web of streetlights, traffic lights, and illuminated skyscrapers, symbolizing Cloudflare's network protection",
 "ai-agents-target-130-aerospace-and-defense-firms": "Aerial view of a defense manufacturing facility with aircraft parts, metallic hues, and a blue-grey runway",
-"sam-altman-calls-for-federal-agency-to-guard-frontier-ai": "a lighthouse on a rocky coast sweeping its beam across a stormy turquoise sea at dusk"
+"sam-altman-calls-for-federal-agency-to-guard-frontier-ai": "a lighthouse on a rocky coast sweeping its beam across a stormy turquoise sea at dusk",
+"exposed-attacker-servers-reveal-ai-agent-cyberattacks": "A financial institution's server room with rows of humming machines, a few loose coins on the floor, and a subtle green glow."
 },
 "logo": [
 "Zuckerberg promises superintelligence ai for all",
@@ -472,6 +475,7 @@
 "apple-updates-homeview-software-273-with-third-party-ai-apps",
 "artex-ai-framework-used-by-storm-3358-in-financial-sector-attacks",
 "atlassian-data-center-flaw-exploited-hours-after-disclosure",
+"australia-takes-government-portals-offline-amid-rising-cyber-threats",
 "autonomous-cairn-ai-agents-uncover-zero-day-vulnerability-unassisted",
 "aws-and-openai-partner-to-secure-ai-model-training-environments",
 "aws-centers-reinvent-2026-security-track-on-autonomous-ai-agents",
@@ -531,6 +535,7 @@
 "expanding-the-cyber-verification-program",
 "experts-clarify-ai-discovered-encryption-attacks-and-pqc-plans",
 "exposed-artex-ai-hacking-consoles-surface-across-1465-hosts",
+"exposed-attacker-servers-reveal-ai-agent-cyberattacks",
 "fake-ai-domains-deploy-clickfix-lures-net-guard-malware-and-search",
 "fake-claude-and-chatgpt-lures-target-corporate-developers",
 "fake-mcp-servers-on-github-target-claude-and-cursor-users",
@@ -951,7 +956,9 @@
 "ai-agents-target-130-aerospace-and-defense-firms": "color",
 "openai-mandates-safety-cases-for-all-inference-research-workloads": "g_pop",
 "sam-altman-calls-for-federal-agency-to-guard-frontier-ai": "pop",
-"anthropic-reports-opensource-maintainers-fixed-21337-scannerfound-flaws": "g_stat"
+"anthropic-reports-opensource-maintainers-fixed-21337-scannerfound-flaws": "g_stat",
+"exposed-attacker-servers-reveal-ai-agent-cyberattacks": "riso",
+"australia-takes-government-portals-offline-amid-rising-cyber-threats": "g_duoblue"
 },
 "people": {
 "google-cloud-races-to-catch-up-in-the-ai-deployment-wars-wit-0": {},
@@ -1214,6 +1221,8 @@
 "ai-agents-target-130-aerospace-and-defense-firms": {},
 "openai-mandates-safety-cases-for-all-inference-research-workloads": {},
 "sam-altman-calls-for-federal-agency-to-guard-frontier-ai": {},
-"anthropic-reports-opensource-maintainers-fixed-21337-scannerfound-flaws": {}
+"anthropic-reports-opensource-maintainers-fixed-21337-scannerfound-flaws": {},
+"exposed-attacker-servers-reveal-ai-agent-cyberattacks": {},
+"australia-takes-government-portals-offline-amid-rising-cyber-threats": {}
 }
 }
