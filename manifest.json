@@ -43,6 +43,7 @@
 "apache-warns-of-unpatched-flaw-in-retired-submarine-platform",
 "apple-releases-ios-273-with-expanded-siri-ai-app-actions",
 "apple-updates-homeview-software-273-with-third-party-ai-apps",
+"artex-ai-agents-target-51-us-government-agencies-in-unauthorized-campaigns",
 "artex-ai-framework-used-by-storm-3358-in-financial-sector-attacks",
 "atlassian-data-center-flaw-exploited-hours-after-disclosure",
 "australia-takes-government-portals-offline-amid-rising-cyber-threats",
@@ -213,6 +214,7 @@
 "openrouter-drops-3-inference-providers-after-months-of-prompt-theft",
 "oracles-iam-upgrade-fuels-ai-transformation-while-raising-new-security-stakes",
 "palo-alto-networks-announces-acquisition-of-clutch-security",
+"papercut-warns-of-active-aidriven-attacks-on-internetfacing-ngmf-servers",
 "pingcap-source-theft-bluesky-phishing-and-opencode-breach-dominate",
 "plextrac-integrates-ai-validation-agent-to-automate-pentest-retests",
 "post-training-supply-chain-attacks-can-hijack-coding-ai-agents",
@@ -428,7 +430,9 @@
 "cloudflare-unveils-autonomous-waf-to-block-agentic-scanners": "a cityscape at blue hour with a web of streetlights, traffic lights, and illuminated skyscrapers, symbolizing Cloudflare's network protection",
 "ai-agents-target-130-aerospace-and-defense-firms": "Aerial view of a defense manufacturing facility with aircraft parts, metallic hues, and a blue-grey runway",
 "sam-altman-calls-for-federal-agency-to-guard-frontier-ai": "a lighthouse on a rocky coast sweeping its beam across a stormy turquoise sea at dusk",
-"exposed-attacker-servers-reveal-ai-agent-cyberattacks": "A financial institution's server room with rows of humming machines, a few loose coins on the floor, and a subtle green glow."
+"exposed-attacker-servers-reveal-ai-agent-cyberattacks": "A financial institution's server room with rows of humming machines, a few loose coins on the floor, and a subtle green glow.",
+"papercut-warns-of-active-aidriven-attacks-on-internetfacing-ngmf-servers": "A print server in a dimly lit office, with paper trays and a cracked glass panel, amidst warm beige and grey tones.",
+"artex-ai-agents-target-51-us-government-agencies-in-unauthorized-campaigns": "A U.S. Air Force colonel's office with a desk, uniform, and American flag, in warm natural light and earthy tones."
 },
 "logo": [
 "Zuckerberg promises superintelligence ai for all",
@@ -473,6 +477,7 @@
 "apache-warns-of-unpatched-flaw-in-retired-submarine-platform",
 "apple-releases-ios-273-with-expanded-siri-ai-app-actions",
 "apple-updates-homeview-software-273-with-third-party-ai-apps",
+"artex-ai-agents-target-51-us-government-agencies-in-unauthorized-campaigns",
 "artex-ai-framework-used-by-storm-3358-in-financial-sector-attacks",
 "atlassian-data-center-flaw-exploited-hours-after-disclosure",
 "australia-takes-government-portals-offline-amid-rising-cyber-threats",
@@ -643,6 +648,7 @@
 "openrouter-drops-3-inference-providers-after-months-of-prompt-theft",
 "oracles-iam-upgrade-fuels-ai-transformation-while-raising-new-security-stakes",
 "palo-alto-networks-announces-acquisition-of-clutch-security",
+"papercut-warns-of-active-aidriven-attacks-on-internetfacing-ngmf-servers",
 "pingcap-source-theft-bluesky-phishing-and-opencode-breach-dominate",
 "plextrac-integrates-ai-validation-agent-to-automate-pentest-retests",
 "post-training-supply-chain-attacks-can-hijack-coding-ai-agents",
@@ -958,7 +964,9 @@
 "sam-altman-calls-for-federal-agency-to-guard-frontier-ai": "pop",
 "anthropic-reports-opensource-maintainers-fixed-21337-scannerfound-flaws": "g_stat",
 "exposed-attacker-servers-reveal-ai-agent-cyberattacks": "riso",
-"australia-takes-government-portals-offline-amid-rising-cyber-threats": "g_duoblue"
+"australia-takes-government-portals-offline-amid-rising-cyber-threats": "g_duoblue",
+"artex-ai-agents-target-51-us-government-agencies-in-unauthorized-campaigns": "color",
+"papercut-warns-of-active-aidriven-attacks-on-internetfacing-ngmf-servers": "cinematic"
 },
 "people": {
 "google-cloud-races-to-catch-up-in-the-ai-deployment-wars-wit-0": {},
@@ -1223,6 +1231,8 @@
 "sam-altman-calls-for-federal-agency-to-guard-frontier-ai": {},
 "anthropic-reports-opensource-maintainers-fixed-21337-scannerfound-flaws": {},
 "exposed-attacker-servers-reveal-ai-agent-cyberattacks": {},
-"australia-takes-government-portals-offline-amid-rising-cyber-threats": {}
+"australia-takes-government-portals-offline-amid-rising-cyber-threats": {},
+"artex-ai-agents-target-51-us-government-agencies-in-unauthorized-campaigns": {},
+"papercut-warns-of-active-aidriven-attacks-on-internetfacing-ngmf-servers": {}
 }
 }
