@@ -39,6 +39,7 @@
 "anthropic-themed-phishing-emails-bypass-major-security-tools",
 "anthropic-warns-small-ai-models-could-selfreplicate-on-iot-devices-by",
 "anthropics-aidriven-research-acceleration-alarms-experts-after-metr-report",
+"anthropics-oss-scanner-drives-fixes-for-over-21000-opensource-issues",
 "apache-patches-http2-race-condition-found-by-anthropic-google",
 "apache-warns-of-unpatched-flaw-in-retired-submarine-platform",
 "apple-releases-ios-273-with-expanded-siri-ai-app-actions",
@@ -215,6 +216,7 @@
 "openrouter-drops-3-inference-providers-after-months-of-prompt-theft",
 "oracles-iam-upgrade-fuels-ai-transformation-while-raising-new-security-stakes",
 "palo-alto-networks-announces-acquisition-of-clutch-security",
+"palo-alto-networks-to-buy-israeli-ai-redteam-startup-terra-security-for",
 "papercut-warns-of-active-aidriven-attacks-on-internetfacing-ngmf-servers",
 "pingcap-source-theft-bluesky-phishing-and-opencode-breach-dominate",
 "plextrac-integrates-ai-validation-agent-to-automate-pentest-retests",
@@ -435,7 +437,8 @@
 "exposed-attacker-servers-reveal-ai-agent-cyberattacks": "A financial institution's server room with rows of humming machines, a few loose coins on the floor, and a subtle green glow.",
 "papercut-warns-of-active-aidriven-attacks-on-internetfacing-ngmf-servers": "A print server in a dimly lit office, with paper trays and a cracked glass panel, amidst warm beige and grey tones.",
 "artex-ai-agents-target-51-us-government-agencies-in-unauthorized-campaigns": "A U.S. Air Force colonel's office with a desk, uniform, and American flag, in warm natural light and earthy tones.",
-"rabbit-os3-overhaul-turns-r1-into-remote-voice-hub-for-ai-agents": "A robot in a home office, with a microphone and multiple computer devices, in a natural wood tone palette."
+"rabbit-os3-overhaul-turns-r1-into-remote-voice-hub-for-ai-agents": "A robot in a home office, with a microphone and multiple computer devices, in a natural wood tone palette.",
+"anthropics-oss-scanner-drives-fixes-for-over-21000-opensource-issues": "a glass pane with a small, mapped crack, on a Drupal website development office window, with a cityscape outside"
 },
 "logo": [
 "Zuckerberg promises superintelligence ai for all",
@@ -476,6 +479,7 @@
 "anthropic-themed-phishing-emails-bypass-major-security-tools",
 "anthropic-warns-small-ai-models-could-selfreplicate-on-iot-devices-by",
 "anthropics-aidriven-research-acceleration-alarms-experts-after-metr-report",
+"anthropics-oss-scanner-drives-fixes-for-over-21000-opensource-issues",
 "apache-patches-http2-race-condition-found-by-anthropic-google",
 "apache-warns-of-unpatched-flaw-in-retired-submarine-platform",
 "apple-releases-ios-273-with-expanded-siri-ai-app-actions",
@@ -652,6 +656,7 @@
 "openrouter-drops-3-inference-providers-after-months-of-prompt-theft",
 "oracles-iam-upgrade-fuels-ai-transformation-while-raising-new-security-stakes",
 "palo-alto-networks-announces-acquisition-of-clutch-security",
+"palo-alto-networks-to-buy-israeli-ai-redteam-startup-terra-security-for",
 "papercut-warns-of-active-aidriven-attacks-on-internetfacing-ngmf-servers",
 "pingcap-source-theft-bluesky-phishing-and-opencode-breach-dominate",
 "plextrac-integrates-ai-validation-agent-to-automate-pentest-retests",
@@ -973,7 +978,9 @@
 "artex-ai-agents-target-51-us-government-agencies-in-unauthorized-campaigns": "color",
 "papercut-warns-of-active-aidriven-attacks-on-internetfacing-ngmf-servers": "cinematic",
 "rabbit-os3-overhaul-turns-r1-into-remote-voice-hub-for-ai-agents": "pop",
-"jfrog-finds-40-hugging-face-repositories-testing-infrastructure-attacks": "g_spot"
+"jfrog-finds-40-hugging-face-repositories-testing-infrastructure-attacks": "g_spot",
+"palo-alto-networks-to-buy-israeli-ai-redteam-startup-terra-security-for": "g_stat",
+"anthropics-oss-scanner-drives-fixes-for-over-21000-opensource-issues": "duo_blue"
 },
 "people": {
 "google-cloud-races-to-catch-up-in-the-ai-deployment-wars-wit-0": {},
@@ -1242,6 +1249,8 @@
 "artex-ai-agents-target-51-us-government-agencies-in-unauthorized-campaigns": {},
 "papercut-warns-of-active-aidriven-attacks-on-internetfacing-ngmf-servers": {},
 "rabbit-os3-overhaul-turns-r1-into-remote-voice-hub-for-ai-agents": {},
-"jfrog-finds-40-hugging-face-repositories-testing-infrastructure-attacks": {}
+"jfrog-finds-40-hugging-face-repositories-testing-infrastructure-attacks": {},
+"palo-alto-networks-to-buy-israeli-ai-redteam-startup-terra-security-for": {},
+"anthropics-oss-scanner-drives-fixes-for-over-21000-opensource-issues": {}
 }
 }
