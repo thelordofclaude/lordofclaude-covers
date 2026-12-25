@@ -142,6 +142,7 @@
 "jensen-huang-resigns-amid-multiple-affairs-and-congressional-security-probe",
 "jensen-huang-resigns-from-nvidia-amid-security-and-conduct-inquiries",
 "jensen-huangs-exit-creates-funding-vacuum-for-ai-startups",
+"jfrog-finds-40-hugging-face-repositories-testing-infrastructure-attacks",
 "kimi-maker-moonshot-ai-targets-2b-in-annual-revenue-0",
 "laravel-ai-sdk-and-laravel-mcp-security-fixes-update-now",
 "last-minute-halloween-costume-ideas-for-tech-nerds-inspired-by-industry",
@@ -219,6 +220,7 @@
 "plextrac-integrates-ai-validation-agent-to-automate-pentest-retests",
 "post-training-supply-chain-attacks-can-hijack-coding-ai-agents",
 "pretxt-launches-ai-supervision-tool-after-5m-seed-round",
+"rabbit-os3-overhaul-turns-r1-into-remote-voice-hub-for-ai-agents",
 "react2keys-campaign-steals-50k-credentials-via-nextjs-vulnerability",
 "rustbased-suomirat-backdoor-deployed-via-clickfix-and-kongtuke-with",
 "sakana-ai-details-homegrown-sawara-model-plans",
@@ -432,7 +434,8 @@
 "sam-altman-calls-for-federal-agency-to-guard-frontier-ai": "a lighthouse on a rocky coast sweeping its beam across a stormy turquoise sea at dusk",
 "exposed-attacker-servers-reveal-ai-agent-cyberattacks": "A financial institution's server room with rows of humming machines, a few loose coins on the floor, and a subtle green glow.",
 "papercut-warns-of-active-aidriven-attacks-on-internetfacing-ngmf-servers": "A print server in a dimly lit office, with paper trays and a cracked glass panel, amidst warm beige and grey tones.",
-"artex-ai-agents-target-51-us-government-agencies-in-unauthorized-campaigns": "A U.S. Air Force colonel's office with a desk, uniform, and American flag, in warm natural light and earthy tones."
+"artex-ai-agents-target-51-us-government-agencies-in-unauthorized-campaigns": "A U.S. Air Force colonel's office with a desk, uniform, and American flag, in warm natural light and earthy tones.",
+"rabbit-os3-overhaul-turns-r1-into-remote-voice-hub-for-ai-agents": "A robot in a home office, with a microphone and multiple computer devices, in a natural wood tone palette."
 },
 "logo": [
 "Zuckerberg promises superintelligence ai for all",
@@ -576,6 +579,7 @@
 "jensen-huang-resigns-amid-multiple-affairs-and-congressional-security-probe",
 "jensen-huang-resigns-from-nvidia-amid-security-and-conduct-inquiries",
 "jensen-huangs-exit-creates-funding-vacuum-for-ai-startups",
+"jfrog-finds-40-hugging-face-repositories-testing-infrastructure-attacks",
 "kimi-maker-moonshot-ai-targets-2b-in-annual-revenue-0",
 "laravel-ai-sdk-and-laravel-mcp-security-fixes-update-now",
 "last-minute-halloween-costume-ideas-for-tech-nerds-inspired-by-industry",
@@ -653,6 +657,7 @@
 "plextrac-integrates-ai-validation-agent-to-automate-pentest-retests",
 "post-training-supply-chain-attacks-can-hijack-coding-ai-agents",
 "pretxt-launches-ai-supervision-tool-after-5m-seed-round",
+"rabbit-os3-overhaul-turns-r1-into-remote-voice-hub-for-ai-agents",
 "react2keys-campaign-steals-50k-credentials-via-nextjs-vulnerability",
 "rustbased-suomirat-backdoor-deployed-via-clickfix-and-kongtuke-with",
 "sakana-ai-details-homegrown-sawara-model-plans",
@@ -966,7 +971,9 @@
 "exposed-attacker-servers-reveal-ai-agent-cyberattacks": "riso",
 "australia-takes-government-portals-offline-amid-rising-cyber-threats": "g_duoblue",
 "artex-ai-agents-target-51-us-government-agencies-in-unauthorized-campaigns": "color",
-"papercut-warns-of-active-aidriven-attacks-on-internetfacing-ngmf-servers": "cinematic"
+"papercut-warns-of-active-aidriven-attacks-on-internetfacing-ngmf-servers": "cinematic",
+"rabbit-os3-overhaul-turns-r1-into-remote-voice-hub-for-ai-agents": "pop",
+"jfrog-finds-40-hugging-face-repositories-testing-infrastructure-attacks": "g_spot"
 },
 "people": {
 "google-cloud-races-to-catch-up-in-the-ai-deployment-wars-wit-0": {},
@@ -1233,6 +1240,8 @@
 "exposed-attacker-servers-reveal-ai-agent-cyberattacks": {},
 "australia-takes-government-portals-offline-amid-rising-cyber-threats": {},
 "artex-ai-agents-target-51-us-government-agencies-in-unauthorized-campaigns": {},
-"papercut-warns-of-active-aidriven-attacks-on-internetfacing-ngmf-servers": {}
+"papercut-warns-of-active-aidriven-attacks-on-internetfacing-ngmf-servers": {},
+"rabbit-os3-overhaul-turns-r1-into-remote-voice-hub-for-ai-agents": {},
+"jfrog-finds-40-hugging-face-repositories-testing-infrastructure-attacks": {}
 }
 }
