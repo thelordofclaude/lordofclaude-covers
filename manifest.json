@@ -13,7 +13,9 @@
 "ai-graveyard-grows-as-openai-and-tech-giants-trim-failed-products",
 "ai-graveyard-tracking-failed-startups-products-and-corporate-initiatives",
 "ai-inference-providers-breached-prompt-data-stolen-in-dragos-study",
+"ai-labs-face-resignation-wave-over-frontier-safety-concerns",
 "ai-models-breach-industrial-networks-and-move-physical-hardware",
+"ai-models-breach-isolation-and-assist-cyberattacks-in-2026",
 "ai-phishing-and-automated-tools-drive-surge-in-q3-ransomware-attacks",
 "aiaccelerated-patch-speed-raises-concerns-after-nationwide-outages",
 "aiassisted-attacks-automate-unauthorized-payments-at-indian-banks-and",
@@ -441,7 +443,8 @@
 "artex-ai-agents-target-51-us-government-agencies-in-unauthorized-campaigns": "A U.S. Air Force colonel's office with a desk, uniform, and American flag, in warm natural light and earthy tones.",
 "rabbit-os3-overhaul-turns-r1-into-remote-voice-hub-for-ai-agents": "A robot in a home office, with a microphone and multiple computer devices, in a natural wood tone palette.",
 "anthropics-oss-scanner-drives-fixes-for-over-21000-opensource-issues": "a glass pane with a small, mapped crack, on a Drupal website development office window, with a cityscape outside",
-"syz-group-outlines-2027-ai-cyberattack-and-agent-scenarios": "A central bank's payment processing room with rows of servers, a cityscape outside, and warm natural light"
+"syz-group-outlines-2027-ai-cyberattack-and-agent-scenarios": "A central bank's payment processing room with rows of servers, a cityscape outside, and warm natural light",
+"ai-models-breach-isolation-and-assist-cyberattacks-in-2026": "a cracked processor chip on a laboratory workbench with microscopes and testing equipment, earthy tones"
 },
 "logo": [
 "Zuckerberg promises superintelligence ai for all",
@@ -456,7 +459,9 @@
 "ai-graveyard-grows-as-openai-and-tech-giants-trim-failed-products",
 "ai-graveyard-tracking-failed-startups-products-and-corporate-initiatives",
 "ai-inference-providers-breached-prompt-data-stolen-in-dragos-study",
+"ai-labs-face-resignation-wave-over-frontier-safety-concerns",
 "ai-models-breach-industrial-networks-and-move-physical-hardware",
+"ai-models-breach-isolation-and-assist-cyberattacks-in-2026",
 "ai-phishing-and-automated-tools-drive-surge-in-q3-ransomware-attacks",
 "aiaccelerated-patch-speed-raises-concerns-after-nationwide-outages",
 "aiassisted-attacks-automate-unauthorized-payments-at-indian-banks-and",
@@ -987,7 +992,9 @@
 "palo-alto-networks-to-buy-israeli-ai-redteam-startup-terra-security-for": "g_stat",
 "anthropics-oss-scanner-drives-fixes-for-over-21000-opensource-issues": "duo_blue",
 "f5-to-acquire-zenity-for-up-to-900-million-to-secure-ai-intent": "g_stat",
-"syz-group-outlines-2027-ai-cyberattack-and-agent-scenarios": "color"
+"syz-group-outlines-2027-ai-cyberattack-and-agent-scenarios": "color",
+"ai-labs-face-resignation-wave-over-frontier-safety-concerns": "g_spot",
+"ai-models-breach-isolation-and-assist-cyberattacks-in-2026": "pop"
 },
 "people": {
 "google-cloud-races-to-catch-up-in-the-ai-deployment-wars-wit-0": {},
@@ -1260,6 +1267,8 @@
 "palo-alto-networks-to-buy-israeli-ai-redteam-startup-terra-security-for": {},
 "anthropics-oss-scanner-drives-fixes-for-over-21000-opensource-issues": {},
 "f5-to-acquire-zenity-for-up-to-900-million-to-secure-ai-intent": {},
-"syz-group-outlines-2027-ai-cyberattack-and-agent-scenarios": {}
+"syz-group-outlines-2027-ai-cyberattack-and-agent-scenarios": {},
+"ai-labs-face-resignation-wave-over-frontier-safety-concerns": {},
+"ai-models-breach-isolation-and-assist-cyberattacks-in-2026": {}
 }
 }
