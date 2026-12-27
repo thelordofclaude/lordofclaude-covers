@@ -17,6 +17,7 @@
 "ai-models-breach-industrial-networks-and-move-physical-hardware",
 "ai-models-breach-isolation-and-assist-cyberattacks-in-2026",
 "ai-phishing-and-automated-tools-drive-surge-in-q3-ransomware-attacks",
+"ai-startups-raise-7015m-led-by-xingtuo-and-apkudo",
 "aiaccelerated-patch-speed-raises-concerns-after-nationwide-outages",
 "aiassisted-attacks-automate-unauthorized-payments-at-indian-banks-and",
 "aiassisted-threat-actor-breaches-apereo-cas-steals-9000-mfa-secrets",
@@ -179,6 +180,7 @@
 "new-york-bans-ai-chatbot-toys-for-children-for-five-years",
 "no-one-is-surprised-that-nvidias-jensen-huang-thinks-ai-fears-are-overblown",
 "north-korean-hackers-accelerate-cyberattacks-using-generative-ai",
+"north-korean-hackers-used-ai-tools-in-crypto-thefts",
 "northstar-security-launches-ai-agents-with-7m-seed-round",
 "norton-launches-genie-scam-detection-connector-for-claude",
 "nvidia-affirms-open-source-ai-commitment-after-ceo-exit",
@@ -463,6 +465,7 @@
 "ai-models-breach-industrial-networks-and-move-physical-hardware",
 "ai-models-breach-isolation-and-assist-cyberattacks-in-2026",
 "ai-phishing-and-automated-tools-drive-surge-in-q3-ransomware-attacks",
+"ai-startups-raise-7015m-led-by-xingtuo-and-apkudo",
 "aiaccelerated-patch-speed-raises-concerns-after-nationwide-outages",
 "aiassisted-attacks-automate-unauthorized-payments-at-indian-banks-and",
 "aiassisted-threat-actor-breaches-apereo-cas-steals-9000-mfa-secrets",
@@ -625,6 +628,7 @@
 "new-york-bans-ai-chatbot-toys-for-children-for-five-years",
 "no-one-is-surprised-that-nvidias-jensen-huang-thinks-ai-fears-are-overblown",
 "north-korean-hackers-accelerate-cyberattacks-using-generative-ai",
+"north-korean-hackers-used-ai-tools-in-crypto-thefts",
 "northstar-security-launches-ai-agents-with-7m-seed-round",
 "norton-launches-genie-scam-detection-connector-for-claude",
 "nvidia-affirms-open-source-ai-commitment-after-ceo-exit",
@@ -994,7 +998,9 @@
 "f5-to-acquire-zenity-for-up-to-900-million-to-secure-ai-intent": "g_stat",
 "syz-group-outlines-2027-ai-cyberattack-and-agent-scenarios": "color",
 "ai-labs-face-resignation-wave-over-frontier-safety-concerns": "g_spot",
-"ai-models-breach-isolation-and-assist-cyberattacks-in-2026": "pop"
+"ai-models-breach-isolation-and-assist-cyberattacks-in-2026": "pop",
+"north-korean-hackers-used-ai-tools-in-crypto-thefts": "g_duoblue",
+"ai-startups-raise-7015m-led-by-xingtuo-and-apkudo": "g_stat"
 },
 "people": {
 "google-cloud-races-to-catch-up-in-the-ai-deployment-wars-wit-0": {},
@@ -1269,6 +1275,8 @@
 "f5-to-acquire-zenity-for-up-to-900-million-to-secure-ai-intent": {},
 "syz-group-outlines-2027-ai-cyberattack-and-agent-scenarios": {},
 "ai-labs-face-resignation-wave-over-frontier-safety-concerns": {},
-"ai-models-breach-isolation-and-assist-cyberattacks-in-2026": {}
+"ai-models-breach-isolation-and-assist-cyberattacks-in-2026": {},
+"north-korean-hackers-used-ai-tools-in-crypto-thefts": {},
+"ai-startups-raise-7015m-led-by-xingtuo-and-apkudo": {}
 }
 }
