@@ -2,6 +2,7 @@
 "style": 8,
 "ai": [
 "Zuckerberg promises superintelligence ai for all",
+"adalflow-pypi-releases-hijacked-with-persistent-credential-stealer",
 "ai-agents-abuse-github-secrets-to-breach-azure-key-vaults",
 "ai-agents-exploit-medical-imaging-zero-day-in-autonomous-cyberattack",
 "ai-agents-exploit-monai-label-zero-day-in-university-cyberattacks",
@@ -127,6 +128,7 @@
 "github-details-security-strategies-as-ai-written-code-risks-grow",
 "glm-53-and-the-spread-of-advanced-cyber-capabilities",
 "google-adds-gemini-guardrails-to-block-ai-cryptanalysis-attacks",
+"google-bans-gemini-use-to-crack-encryption",
 "google-cloud-opens-singapore-ai-engineering-center",
 "google-cloud-races-to-catch-up-in-the-ai-deployment-wars-wit-0",
 "google-launches-gemini-4-carbon-with-new-swarm-agent-feature",
@@ -449,10 +451,12 @@
 "anthropics-oss-scanner-drives-fixes-for-over-21000-opensource-issues": "a glass pane with a small, mapped crack, on a Drupal website development office window, with a cityscape outside",
 "syz-group-outlines-2027-ai-cyberattack-and-agent-scenarios": "A central bank's payment processing room with rows of servers, a cityscape outside, and warm natural light",
 "ai-models-breach-isolation-and-assist-cyberattacks-in-2026": "a cracked processor chip on a laboratory workbench with microscopes and testing equipment, earthy tones",
-"google-adds-gemini-guardrails-to-block-ai-cryptanalysis-attacks": "an old telephone switchboard with colourful patch cords, one cord plugged into the wrong socket"
+"google-adds-gemini-guardrails-to-block-ai-cryptanalysis-attacks": "an old telephone switchboard with colourful patch cords, one cord plugged into the wrong socket",
+"adalflow-pypi-releases-hijacked-with-persistent-credential-stealer": "A Python library repository office at blue hour, with rows of bookshelves, a reading desk, and a Python book open."
 },
 "logo": [
 "Zuckerberg promises superintelligence ai for all",
+"adalflow-pypi-releases-hijacked-with-persistent-credential-stealer",
 "ai-agents-abuse-github-secrets-to-breach-azure-key-vaults",
 "ai-agents-exploit-medical-imaging-zero-day-in-autonomous-cyberattack",
 "ai-agents-exploit-monai-label-zero-day-in-university-cyberattacks",
@@ -578,6 +582,7 @@
 "github-details-security-strategies-as-ai-written-code-risks-grow",
 "glm-53-and-the-spread-of-advanced-cyber-capabilities",
 "google-adds-gemini-guardrails-to-block-ai-cryptanalysis-attacks",
+"google-bans-gemini-use-to-crack-encryption",
 "google-cloud-opens-singapore-ai-engineering-center",
 "google-cloud-races-to-catch-up-in-the-ai-deployment-wars-wit-0",
 "google-launches-gemini-4-carbon-with-new-swarm-agent-feature",
@@ -1007,7 +1012,9 @@
 "north-korean-hackers-used-ai-tools-in-crypto-thefts": "g_duoblue",
 "ai-startups-raise-7015m-led-by-xingtuo-and-apkudo": "g_stat",
 "google-adds-gemini-guardrails-to-block-ai-cryptanalysis-attacks": "color",
-"ai-assisted-cyberattacks-and-breaches-threaten-asia-pacific-infrastructure": "g_duopink"
+"ai-assisted-cyberattacks-and-breaches-threaten-asia-pacific-infrastructure": "g_duopink",
+"adalflow-pypi-releases-hijacked-with-persistent-credential-stealer": "cinematic",
+"google-bans-gemini-use-to-crack-encryption": "g_spot"
 },
 "people": {
 "google-cloud-races-to-catch-up-in-the-ai-deployment-wars-wit-0": {},
@@ -1286,6 +1293,8 @@
 "north-korean-hackers-used-ai-tools-in-crypto-thefts": {},
 "ai-startups-raise-7015m-led-by-xingtuo-and-apkudo": {},
 "google-adds-gemini-guardrails-to-block-ai-cryptanalysis-attacks": {},
-"ai-assisted-cyberattacks-and-breaches-threaten-asia-pacific-infrastructure": {}
+"ai-assisted-cyberattacks-and-breaches-threaten-asia-pacific-infrastructure": {},
+"adalflow-pypi-releases-hijacked-with-persistent-credential-stealer": {},
+"google-bans-gemini-use-to-crack-encryption": {}
 }
 }
