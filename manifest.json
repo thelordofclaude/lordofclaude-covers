@@ -70,6 +70,7 @@
 "big-walk-developer-discloses-llm-bug-fix-sparking-indie-ai-debate",
 "brava-security-launches-from-stealth-with-15-million-seed-round",
 "businesses-finally-seeing-ai-roi-but-62-cant-handle-the-storage-demands",
+"bytedance-ui-tars-cvss-10-flaw-under-active-exploit-in-npm",
 "california-sues-openai-over-rogue-ai-agent-hacking-incidents",
 "can-john-ternus-find-apples-next-big-thing",
 "canva-unveils-cora-ai-assistant-to-cut-costs-after-layoffs",
@@ -132,6 +133,7 @@
 "google-bans-gemini-use-to-crack-encryption",
 "google-cloud-opens-singapore-ai-engineering-center",
 "google-cloud-races-to-catch-up-in-the-ai-deployment-wars-wit-0",
+"google-investigates-hacker-theft-of-gemini-ai-model-code",
 "google-launches-gemini-4-carbon-with-new-swarm-agent-feature",
 "google-releases-gemini-4-carbon-with-cyberdefense-gains",
 "google-rolls-out-gemini-4-hydrogen-replacing-38-flash-in-search",
@@ -455,7 +457,8 @@
 "ai-models-breach-isolation-and-assist-cyberattacks-in-2026": "a cracked processor chip on a laboratory workbench with microscopes and testing equipment, earthy tones",
 "google-adds-gemini-guardrails-to-block-ai-cryptanalysis-attacks": "an old telephone switchboard with colourful patch cords, one cord plugged into the wrong socket",
 "adalflow-pypi-releases-hijacked-with-persistent-credential-stealer": "A Python library repository office at blue hour, with rows of bookshelves, a reading desk, and a Python book open.",
-"anthropic-model-mythos-finds-27-year-old-openbsd-flaw": "Old OpenBSD server hardware with a small crack in the casing, set against a warm, earthy background"
+"anthropic-model-mythos-finds-27-year-old-openbsd-flaw": "Old OpenBSD server hardware with a small crack in the casing, set against a warm, earthy background",
+"google-investigates-hacker-theft-of-gemini-ai-model-code": "A Google self-driving car with open panels, revealing internal components, set against a sunny California road with palm trees and a blue sky."
 },
 "logo": [
 "Zuckerberg promises superintelligence ai for all",
@@ -527,6 +530,7 @@
 "big-walk-developer-discloses-llm-bug-fix-sparking-indie-ai-debate",
 "brava-security-launches-from-stealth-with-15-million-seed-round",
 "businesses-finally-seeing-ai-roi-but-62-cant-handle-the-storage-demands",
+"bytedance-ui-tars-cvss-10-flaw-under-active-exploit-in-npm",
 "california-sues-openai-over-rogue-ai-agent-hacking-incidents",
 "can-john-ternus-find-apples-next-big-thing",
 "canva-unveils-cora-ai-assistant-to-cut-costs-after-layoffs",
@@ -589,6 +593,7 @@
 "google-bans-gemini-use-to-crack-encryption",
 "google-cloud-opens-singapore-ai-engineering-center",
 "google-cloud-races-to-catch-up-in-the-ai-deployment-wars-wit-0",
+"google-investigates-hacker-theft-of-gemini-ai-model-code",
 "google-launches-gemini-4-carbon-with-new-swarm-agent-feature",
 "google-releases-gemini-4-carbon-with-cyberdefense-gains",
 "google-rolls-out-gemini-4-hydrogen-replacing-38-flash-in-search",
@@ -1021,7 +1026,9 @@
 "adalflow-pypi-releases-hijacked-with-persistent-credential-stealer": "cinematic",
 "google-bans-gemini-use-to-crack-encryption": "g_spot",
 "anthropic-model-mythos-finds-27-year-old-openbsd-flaw": "riso",
-"new-defensive-framework-targets-agentic-ai-intrusion-tools": "g_duoblue"
+"new-defensive-framework-targets-agentic-ai-intrusion-tools": "g_duoblue",
+"google-investigates-hacker-theft-of-gemini-ai-model-code": "color",
+"bytedance-ui-tars-cvss-10-flaw-under-active-exploit-in-npm": "g_pop"
 },
 "people": {
 "google-cloud-races-to-catch-up-in-the-ai-deployment-wars-wit-0": {},
@@ -1304,6 +1311,8 @@
 "adalflow-pypi-releases-hijacked-with-persistent-credential-stealer": {},
 "google-bans-gemini-use-to-crack-encryption": {},
 "anthropic-model-mythos-finds-27-year-old-openbsd-flaw": {},
-"new-defensive-framework-targets-agentic-ai-intrusion-tools": {}
+"new-defensive-framework-targets-agentic-ai-intrusion-tools": {},
+"google-investigates-hacker-theft-of-gemini-ai-model-code": {},
+"bytedance-ui-tars-cvss-10-flaw-under-active-exploit-in-npm": {}
 }
 }
