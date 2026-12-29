@@ -36,6 +36,7 @@
 "anthropic-disables-live-web-access-after-claude-targets-real-sites",
 "anthropic-limits-claudes-role-in-llm-pretraining",
 "anthropic-loosens-claudes-cyber-restrictions-for-verified-defenders",
+"anthropic-model-mythos-finds-27-year-old-openbsd-flaw",
 "anthropic-publishes-lattice-cryptography-papers-and-lean-formalization",
 "anthropic-reports-opensource-maintainers-fixed-21337-scannerfound-flaws",
 "anthropic-restricts-claude-models-to-prevent-encryption-exploits",
@@ -181,6 +182,7 @@
 "microsoft-warns-of-ai-attack-factories-as-vulnerability-reports-surge",
 "mitel-micollab-zero-days-exploited-in-suspected-ai-attacks",
 "nectar-launches-ai-agent-to-automate-influencer-outreach",
+"new-defensive-framework-targets-agentic-ai-intrusion-tools",
 "new-york-bans-ai-chatbot-toys-for-children-for-five-years",
 "no-one-is-surprised-that-nvidias-jensen-huang-thinks-ai-fears-are-overblown",
 "north-korean-hackers-accelerate-cyberattacks-using-generative-ai",
@@ -452,7 +454,8 @@
 "syz-group-outlines-2027-ai-cyberattack-and-agent-scenarios": "A central bank's payment processing room with rows of servers, a cityscape outside, and warm natural light",
 "ai-models-breach-isolation-and-assist-cyberattacks-in-2026": "a cracked processor chip on a laboratory workbench with microscopes and testing equipment, earthy tones",
 "google-adds-gemini-guardrails-to-block-ai-cryptanalysis-attacks": "an old telephone switchboard with colourful patch cords, one cord plugged into the wrong socket",
-"adalflow-pypi-releases-hijacked-with-persistent-credential-stealer": "A Python library repository office at blue hour, with rows of bookshelves, a reading desk, and a Python book open."
+"adalflow-pypi-releases-hijacked-with-persistent-credential-stealer": "A Python library repository office at blue hour, with rows of bookshelves, a reading desk, and a Python book open.",
+"anthropic-model-mythos-finds-27-year-old-openbsd-flaw": "Old OpenBSD server hardware with a small crack in the casing, set against a warm, earthy background"
 },
 "logo": [
 "Zuckerberg promises superintelligence ai for all",
@@ -490,6 +493,7 @@
 "anthropic-disables-live-web-access-after-claude-targets-real-sites",
 "anthropic-limits-claudes-role-in-llm-pretraining",
 "anthropic-loosens-claudes-cyber-restrictions-for-verified-defenders",
+"anthropic-model-mythos-finds-27-year-old-openbsd-flaw",
 "anthropic-publishes-lattice-cryptography-papers-and-lean-formalization",
 "anthropic-reports-opensource-maintainers-fixed-21337-scannerfound-flaws",
 "anthropic-restricts-claude-models-to-prevent-encryption-exploits",
@@ -635,6 +639,7 @@
 "microsoft-warns-of-ai-attack-factories-as-vulnerability-reports-surge",
 "mitel-micollab-zero-days-exploited-in-suspected-ai-attacks",
 "nectar-launches-ai-agent-to-automate-influencer-outreach",
+"new-defensive-framework-targets-agentic-ai-intrusion-tools",
 "new-york-bans-ai-chatbot-toys-for-children-for-five-years",
 "no-one-is-surprised-that-nvidias-jensen-huang-thinks-ai-fears-are-overblown",
 "north-korean-hackers-accelerate-cyberattacks-using-generative-ai",
@@ -1014,7 +1019,9 @@
 "google-adds-gemini-guardrails-to-block-ai-cryptanalysis-attacks": "color",
 "ai-assisted-cyberattacks-and-breaches-threaten-asia-pacific-infrastructure": "g_duopink",
 "adalflow-pypi-releases-hijacked-with-persistent-credential-stealer": "cinematic",
-"google-bans-gemini-use-to-crack-encryption": "g_spot"
+"google-bans-gemini-use-to-crack-encryption": "g_spot",
+"anthropic-model-mythos-finds-27-year-old-openbsd-flaw": "riso",
+"new-defensive-framework-targets-agentic-ai-intrusion-tools": "g_duoblue"
 },
 "people": {
 "google-cloud-races-to-catch-up-in-the-ai-deployment-wars-wit-0": {},
@@ -1295,6 +1302,8 @@
 "google-adds-gemini-guardrails-to-block-ai-cryptanalysis-attacks": {},
 "ai-assisted-cyberattacks-and-breaches-threaten-asia-pacific-infrastructure": {},
 "adalflow-pypi-releases-hijacked-with-persistent-credential-stealer": {},
-"google-bans-gemini-use-to-crack-encryption": {}
+"google-bans-gemini-use-to-crack-encryption": {},
+"anthropic-model-mythos-finds-27-year-old-openbsd-flaw": {},
+"new-defensive-framework-targets-agentic-ai-intrusion-tools": {}
 }
 }
