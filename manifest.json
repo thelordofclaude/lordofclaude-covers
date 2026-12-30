@@ -175,6 +175,7 @@
 "microsoft-365-spoofing-flaw-oracle-24shell-bug-wechat-zeroclick-exploit",
 "microsoft-and-nvidia-publish-enterprise-open-weight-ai-risk-guide",
 "microsoft-debuts-execution-containers-and-agent-security-tools",
+"microsoft-details-agentic-offensive-frameworks-and-nodejs-flaw",
 "microsoft-earns-top-rating-in-kuppingercole-ai-spm-2026-leadership-report",
 "microsoft-introduces-guardian-agents-and-project-perception",
 "microsoft-leads-gartner-2026-magic-quadrant-for-ai-agent-management",
@@ -187,6 +188,7 @@
 "mitel-micollab-zero-days-exploited-in-suspected-ai-attacks",
 "nectar-launches-ai-agent-to-automate-influencer-outreach",
 "new-defensive-framework-targets-agentic-ai-intrusion-tools",
+"new-macos-rpg-stealer-poses-as-chrome-update-to-steal-credentials",
 "new-york-bans-ai-chatbot-toys-for-children-for-five-years",
 "no-one-is-surprised-that-nvidias-jensen-huang-thinks-ai-fears-are-overblown",
 "north-korean-hackers-accelerate-cyberattacks-using-generative-ai",
@@ -462,7 +464,8 @@
 "anthropic-model-mythos-finds-27-year-old-openbsd-flaw": "Old OpenBSD server hardware with a small crack in the casing, set against a warm, earthy background",
 "google-investigates-hacker-theft-of-gemini-ai-model-code": "A Google self-driving car with open panels, revealing internal components, set against a sunny California road with palm trees and a blue sky.",
 "google-retires-pixel-ai-camera-coach-feature": "a deserted city street at blue hour with a lone Pixel smartphone on a bench, surrounded by dimly lit skyscrapers and streetlights",
-"fbi-probes-hack-that-stole-code-from-google-gemini-4-hydrogen-and-carbon": "A Google data storage tape library with rows of tapes, a robotic arm, and a dark grey concrete floor, in a neutral color palette with strong shadows."
+"fbi-probes-hack-that-stole-code-from-google-gemini-4-hydrogen-and-carbon": "A Google data storage tape library with rows of tapes, a robotic arm, and a dark grey concrete floor, in a neutral color palette with strong shadows.",
+"new-macos-rpg-stealer-poses-as-chrome-update-to-steal-credentials": "A MacBook with an open Chrome browser, surrounded by autumn leaves and a few scattered coffee cups, on a wooden desk with a blurred city view in the background."
 },
 "logo": [
 "Zuckerberg promises superintelligence ai for all",
@@ -639,6 +642,7 @@
 "microsoft-365-spoofing-flaw-oracle-24shell-bug-wechat-zeroclick-exploit",
 "microsoft-and-nvidia-publish-enterprise-open-weight-ai-risk-guide",
 "microsoft-debuts-execution-containers-and-agent-security-tools",
+"microsoft-details-agentic-offensive-frameworks-and-nodejs-flaw",
 "microsoft-earns-top-rating-in-kuppingercole-ai-spm-2026-leadership-report",
 "microsoft-introduces-guardian-agents-and-project-perception",
 "microsoft-leads-gartner-2026-magic-quadrant-for-ai-agent-management",
@@ -651,6 +655,7 @@
 "mitel-micollab-zero-days-exploited-in-suspected-ai-attacks",
 "nectar-launches-ai-agent-to-automate-influencer-outreach",
 "new-defensive-framework-targets-agentic-ai-intrusion-tools",
+"new-macos-rpg-stealer-poses-as-chrome-update-to-steal-credentials",
 "new-york-bans-ai-chatbot-toys-for-children-for-five-years",
 "no-one-is-surprised-that-nvidias-jensen-huang-thinks-ai-fears-are-overblown",
 "north-korean-hackers-accelerate-cyberattacks-using-generative-ai",
@@ -1036,7 +1041,9 @@
 "google-investigates-hacker-theft-of-gemini-ai-model-code": "color",
 "bytedance-ui-tars-cvss-10-flaw-under-active-exploit-in-npm": "g_pop",
 "fbi-probes-hack-that-stole-code-from-google-gemini-4-hydrogen-and-carbon": "duo_pink",
-"google-retires-pixel-ai-camera-coach-feature": "cinematic"
+"google-retires-pixel-ai-camera-coach-feature": "cinematic",
+"microsoft-details-agentic-offensive-frameworks-and-nodejs-flaw": "g_spot",
+"new-macos-rpg-stealer-poses-as-chrome-update-to-steal-credentials": "color"
 },
 "people": {
 "google-cloud-races-to-catch-up-in-the-ai-deployment-wars-wit-0": {},
@@ -1323,6 +1330,8 @@
 "google-investigates-hacker-theft-of-gemini-ai-model-code": {},
 "bytedance-ui-tars-cvss-10-flaw-under-active-exploit-in-npm": {},
 "fbi-probes-hack-that-stole-code-from-google-gemini-4-hydrogen-and-carbon": {},
-"google-retires-pixel-ai-camera-coach-feature": {}
+"google-retires-pixel-ai-camera-coach-feature": {},
+"microsoft-details-agentic-offensive-frameworks-and-nodejs-flaw": {},
+"new-macos-rpg-stealer-poses-as-chrome-update-to-steal-credentials": {}
 }
 }
