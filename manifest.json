@@ -119,6 +119,7 @@
 "fake-ai-domains-deploy-clickfix-lures-net-guard-malware-and-search",
 "fake-claude-and-chatgpt-lures-target-corporate-developers",
 "fake-mcp-servers-on-github-target-claude-and-cursor-users",
+"fbi-probes-hack-that-stole-code-from-google-gemini-4-hydrogen-and-carbon",
 "fbi-warns-autonomous-ai-frameworks-target-infrastructure",
 "federal-mcp-security-exposure",
 "five-federal-mcp-servers-remain-unpatched-exposing-structural-security-gap",
@@ -136,6 +137,7 @@
 "google-investigates-hacker-theft-of-gemini-ai-model-code",
 "google-launches-gemini-4-carbon-with-new-swarm-agent-feature",
 "google-releases-gemini-4-carbon-with-cyberdefense-gains",
+"google-retires-pixel-ai-camera-coach-feature",
 "google-rolls-out-gemini-4-hydrogen-replacing-38-flash-in-search",
 "governments-warn-of-ai-agent-cyberattacks-exploiting-known-flaws",
 "grand-theft-auto-vi-and-the-limits-of-ai-efficiency",
@@ -458,7 +460,9 @@
 "google-adds-gemini-guardrails-to-block-ai-cryptanalysis-attacks": "an old telephone switchboard with colourful patch cords, one cord plugged into the wrong socket",
 "adalflow-pypi-releases-hijacked-with-persistent-credential-stealer": "A Python library repository office at blue hour, with rows of bookshelves, a reading desk, and a Python book open.",
 "anthropic-model-mythos-finds-27-year-old-openbsd-flaw": "Old OpenBSD server hardware with a small crack in the casing, set against a warm, earthy background",
-"google-investigates-hacker-theft-of-gemini-ai-model-code": "A Google self-driving car with open panels, revealing internal components, set against a sunny California road with palm trees and a blue sky."
+"google-investigates-hacker-theft-of-gemini-ai-model-code": "A Google self-driving car with open panels, revealing internal components, set against a sunny California road with palm trees and a blue sky.",
+"google-retires-pixel-ai-camera-coach-feature": "a deserted city street at blue hour with a lone Pixel smartphone on a bench, surrounded by dimly lit skyscrapers and streetlights",
+"fbi-probes-hack-that-stole-code-from-google-gemini-4-hydrogen-and-carbon": "A Google data storage tape library with rows of tapes, a robotic arm, and a dark grey concrete floor, in a neutral color palette with strong shadows."
 },
 "logo": [
 "Zuckerberg promises superintelligence ai for all",
@@ -579,6 +583,7 @@
 "fake-ai-domains-deploy-clickfix-lures-net-guard-malware-and-search",
 "fake-claude-and-chatgpt-lures-target-corporate-developers",
 "fake-mcp-servers-on-github-target-claude-and-cursor-users",
+"fbi-probes-hack-that-stole-code-from-google-gemini-4-hydrogen-and-carbon",
 "fbi-warns-autonomous-ai-frameworks-target-infrastructure",
 "federal-mcp-security-exposure",
 "five-federal-mcp-servers-remain-unpatched-exposing-structural-security-gap",
@@ -596,6 +601,7 @@
 "google-investigates-hacker-theft-of-gemini-ai-model-code",
 "google-launches-gemini-4-carbon-with-new-swarm-agent-feature",
 "google-releases-gemini-4-carbon-with-cyberdefense-gains",
+"google-retires-pixel-ai-camera-coach-feature",
 "google-rolls-out-gemini-4-hydrogen-replacing-38-flash-in-search",
 "governments-warn-of-ai-agent-cyberattacks-exploiting-known-flaws",
 "grand-theft-auto-vi-and-the-limits-of-ai-efficiency",
@@ -1028,7 +1034,9 @@
 "anthropic-model-mythos-finds-27-year-old-openbsd-flaw": "riso",
 "new-defensive-framework-targets-agentic-ai-intrusion-tools": "g_duoblue",
 "google-investigates-hacker-theft-of-gemini-ai-model-code": "color",
-"bytedance-ui-tars-cvss-10-flaw-under-active-exploit-in-npm": "g_pop"
+"bytedance-ui-tars-cvss-10-flaw-under-active-exploit-in-npm": "g_pop",
+"fbi-probes-hack-that-stole-code-from-google-gemini-4-hydrogen-and-carbon": "duo_pink",
+"google-retires-pixel-ai-camera-coach-feature": "cinematic"
 },
 "people": {
 "google-cloud-races-to-catch-up-in-the-ai-deployment-wars-wit-0": {},
@@ -1313,6 +1321,8 @@
 "anthropic-model-mythos-finds-27-year-old-openbsd-flaw": {},
 "new-defensive-framework-targets-agentic-ai-intrusion-tools": {},
 "google-investigates-hacker-theft-of-gemini-ai-model-code": {},
-"bytedance-ui-tars-cvss-10-flaw-under-active-exploit-in-npm": {}
+"bytedance-ui-tars-cvss-10-flaw-under-active-exploit-in-npm": {},
+"fbi-probes-hack-that-stole-code-from-google-gemini-4-hydrogen-and-carbon": {},
+"google-retires-pixel-ai-camera-coach-feature": {}
 }
 }
