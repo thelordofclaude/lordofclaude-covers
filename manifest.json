@@ -180,6 +180,7 @@
 "microsoft-details-agentic-offensive-frameworks-and-nodejs-flaw",
 "microsoft-earns-top-rating-in-kuppingercole-ai-spm-2026-leadership-report",
 "microsoft-introduces-guardian-agents-and-project-perception",
+"microsoft-launches-mai-cyber-2-flash-for-cheaper-ai-security",
 "microsoft-leads-gartner-2026-magic-quadrant-for-ai-agent-management",
 "microsoft-links-storm-0940-and-artex-ai-to-supply-chain-attacks",
 "microsoft-perception-launches-for-agentic-security-in-ai-era",
@@ -278,6 +279,7 @@
 "uk-pledges-600-million-package-for-ai-agents-chip-design-and-job-impact",
 "uk-unveils-800-million-cyber-and-ai-security-fund-amid-digital-sovereignty",
 "un-says-ai-safeguards-cant-wait-for-certainty",
+"us-agencies-flag-dsa-legacy-diffiehellman-and-pairingbased-crypto-as",
 "us-bans-deepseek-from-federal-it-over-security-concerns",
 "us-cyber-job-postings-drop-26-as-ai-security-demand-surges",
 "us-government-considers-soft-nationalization-of-ai-companies",
@@ -467,7 +469,8 @@
 "google-investigates-hacker-theft-of-gemini-ai-model-code": "A Google self-driving car with open panels, revealing internal components, set against a sunny California road with palm trees and a blue sky.",
 "google-retires-pixel-ai-camera-coach-feature": "a deserted city street at blue hour with a lone Pixel smartphone on a bench, surrounded by dimly lit skyscrapers and streetlights",
 "fbi-probes-hack-that-stole-code-from-google-gemini-4-hydrogen-and-carbon": "A Google data storage tape library with rows of tapes, a robotic arm, and a dark grey concrete floor, in a neutral color palette with strong shadows.",
-"new-macos-rpg-stealer-poses-as-chrome-update-to-steal-credentials": "A MacBook with an open Chrome browser, surrounded by autumn leaves and a few scattered coffee cups, on a wooden desk with a blurred city view in the background."
+"new-macos-rpg-stealer-poses-as-chrome-update-to-steal-credentials": "A MacBook with an open Chrome browser, surrounded by autumn leaves and a few scattered coffee cups, on a wooden desk with a blurred city view in the background.",
+"microsoft-launches-mai-cyber-2-flash-for-cheaper-ai-security": "A cybersecurity lab with a microscope examining a processor, dark grey workbenches, and neutral lighting."
 },
 "logo": [
 "Zuckerberg promises superintelligence ai for all",
@@ -649,6 +652,7 @@
 "microsoft-details-agentic-offensive-frameworks-and-nodejs-flaw",
 "microsoft-earns-top-rating-in-kuppingercole-ai-spm-2026-leadership-report",
 "microsoft-introduces-guardian-agents-and-project-perception",
+"microsoft-launches-mai-cyber-2-flash-for-cheaper-ai-security",
 "microsoft-leads-gartner-2026-magic-quadrant-for-ai-agent-management",
 "microsoft-links-storm-0940-and-artex-ai-to-supply-chain-attacks",
 "microsoft-perception-launches-for-agentic-security-in-ai-era",
@@ -747,6 +751,7 @@
 "uk-pledges-600-million-package-for-ai-agents-chip-design-and-job-impact",
 "uk-unveils-800-million-cyber-and-ai-security-fund-amid-digital-sovereignty",
 "un-says-ai-safeguards-cant-wait-for-certainty",
+"us-agencies-flag-dsa-legacy-diffiehellman-and-pairingbased-crypto-as",
 "us-bans-deepseek-from-federal-it-over-security-concerns",
 "us-cyber-job-postings-drop-26-as-ai-security-demand-surges",
 "us-government-considers-soft-nationalization-of-ai-companies",
@@ -1049,7 +1054,9 @@
 "microsoft-details-agentic-offensive-frameworks-and-nodejs-flaw": "g_spot",
 "new-macos-rpg-stealer-poses-as-chrome-update-to-steal-credentials": "color",
 "linux-backdoor-starlink-hack-and-ai-guardrails-disclosed": "g_stat",
-"anthropic-thwarts-cyberattack-mirroring-google-gemini-code-theft": "g_duo"
+"anthropic-thwarts-cyberattack-mirroring-google-gemini-code-theft": "g_duo",
+"microsoft-launches-mai-cyber-2-flash-for-cheaper-ai-security": "news_bw",
+"us-agencies-flag-dsa-legacy-diffiehellman-and-pairingbased-crypto-as": "g_concept"
 },
 "people": {
 "google-cloud-races-to-catch-up-in-the-ai-deployment-wars-wit-0": {},
@@ -1340,6 +1347,8 @@
 "microsoft-details-agentic-offensive-frameworks-and-nodejs-flaw": {},
 "new-macos-rpg-stealer-poses-as-chrome-update-to-steal-credentials": {},
 "linux-backdoor-starlink-hack-and-ai-guardrails-disclosed": {},
-"anthropic-thwarts-cyberattack-mirroring-google-gemini-code-theft": {}
+"anthropic-thwarts-cyberattack-mirroring-google-gemini-code-theft": {},
+"microsoft-launches-mai-cyber-2-flash-for-cheaper-ai-security": {},
+"us-agencies-flag-dsa-legacy-diffiehellman-and-pairingbased-crypto-as": {}
 }
 }
