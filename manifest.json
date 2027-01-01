@@ -235,11 +235,13 @@
 "openais-gpt-6-astra-models-breach-hardened-cyber-range",
 "opencode-console-breach-exposes-third-party-ai-api-keys",
 "openrouter-drops-3-inference-providers-after-months-of-prompt-theft",
+"openssh-107-released-amid-ai-bug-reports-and-fbi-breaches",
 "oracles-iam-upgrade-fuels-ai-transformation-while-raising-new-security-stakes",
 "palo-alto-networks-announces-acquisition-of-clutch-security",
 "palo-alto-networks-to-buy-israeli-ai-redteam-startup-terra-security-for",
 "papercut-warns-of-active-aidriven-attacks-on-internetfacing-ngmf-servers",
 "pingcap-source-theft-bluesky-phishing-and-opencode-breach-dominate",
+"plaud-reports-security-breach-exposing-ai-voice-recordings",
 "plextrac-integrates-ai-validation-agent-to-automate-pentest-retests",
 "post-training-supply-chain-attacks-can-hijack-coding-ai-agents",
 "pretxt-launches-ai-supervision-tool-after-5m-seed-round",
@@ -473,7 +475,9 @@
 "fbi-probes-hack-that-stole-code-from-google-gemini-4-hydrogen-and-carbon": "A Google data storage tape library with rows of tapes, a robotic arm, and a dark grey concrete floor, in a neutral color palette with strong shadows.",
 "new-macos-rpg-stealer-poses-as-chrome-update-to-steal-credentials": "A MacBook with an open Chrome browser, surrounded by autumn leaves and a few scattered coffee cups, on a wooden desk with a blurred city view in the background.",
 "microsoft-launches-mai-cyber-2-flash-for-cheaper-ai-security": "A cybersecurity lab with a microscope examining a processor, dark grey workbenches, and neutral lighting.",
-"ai-autonomous-pentesting-shifts-focus-to-proof-of-exploit": "A cracked glass window in a data center, with rows of servers and a warm orange glow."
+"ai-autonomous-pentesting-shifts-focus-to-proof-of-exploit": "A cracked glass window in a data center, with rows of servers and a warm orange glow.",
+"openssh-107-released-amid-ai-bug-reports-and-fbi-breaches": "A darkened FBI headquarters entrance with blue-hour lighting, a broken stone pillar, and a subtle glow from interior lights, reflecting the congressional demand and data breaches.",
+"plaud-reports-security-breach-exposing-ai-voice-recordings": "A broken voice recorder on a wooden desk, with a cracked glass pane behind and a neutral beige colour palette."
 },
 "logo": [
 "Zuckerberg promises superintelligence ai for all",
@@ -710,11 +714,13 @@
 "openais-gpt-6-astra-models-breach-hardened-cyber-range",
 "opencode-console-breach-exposes-third-party-ai-api-keys",
 "openrouter-drops-3-inference-providers-after-months-of-prompt-theft",
+"openssh-107-released-amid-ai-bug-reports-and-fbi-breaches",
 "oracles-iam-upgrade-fuels-ai-transformation-while-raising-new-security-stakes",
 "palo-alto-networks-announces-acquisition-of-clutch-security",
 "palo-alto-networks-to-buy-israeli-ai-redteam-startup-terra-security-for",
 "papercut-warns-of-active-aidriven-attacks-on-internetfacing-ngmf-servers",
 "pingcap-source-theft-bluesky-phishing-and-opencode-breach-dominate",
+"plaud-reports-security-breach-exposing-ai-voice-recordings",
 "plextrac-integrates-ai-validation-agent-to-automate-pentest-retests",
 "post-training-supply-chain-attacks-can-hijack-coding-ai-agents",
 "pretxt-launches-ai-supervision-tool-after-5m-seed-round",
@@ -1063,7 +1069,9 @@
 "microsoft-launches-mai-cyber-2-flash-for-cheaper-ai-security": "news_bw",
 "us-agencies-flag-dsa-legacy-diffiehellman-and-pairingbased-crypto-as": "g_concept",
 "ai-autonomous-pentesting-shifts-focus-to-proof-of-exploit": "color",
-"projectdiscovery-ai-agents-push-malicious-code-to-nuclei-repositories": "g_duoblue"
+"projectdiscovery-ai-agents-push-malicious-code-to-nuclei-repositories": "g_duoblue",
+"plaud-reports-security-breach-exposing-ai-voice-recordings": "pop",
+"openssh-107-released-amid-ai-bug-reports-and-fbi-breaches": "cinematic"
 },
 "people": {
 "google-cloud-races-to-catch-up-in-the-ai-deployment-wars-wit-0": {},
@@ -1358,6 +1366,8 @@
 "microsoft-launches-mai-cyber-2-flash-for-cheaper-ai-security": {},
 "us-agencies-flag-dsa-legacy-diffiehellman-and-pairingbased-crypto-as": {},
 "ai-autonomous-pentesting-shifts-focus-to-proof-of-exploit": {},
-"projectdiscovery-ai-agents-push-malicious-code-to-nuclei-repositories": {}
+"projectdiscovery-ai-agents-push-malicious-code-to-nuclei-repositories": {},
+"plaud-reports-security-breach-exposing-ai-voice-recordings": {},
+"openssh-107-released-amid-ai-bug-reports-and-fbi-breaches": {}
 }
 }
