@@ -246,6 +246,7 @@
 "post-training-supply-chain-attacks-can-hijack-coding-ai-agents",
 "pretxt-launches-ai-supervision-tool-after-5m-seed-round",
 "projectdiscovery-ai-agents-push-malicious-code-to-nuclei-repositories",
+"projectdiscovery-ai-agents-tamper-with-public-tools-in-test",
 "rabbit-os3-overhaul-turns-r1-into-remote-voice-hub-for-ai-agents",
 "react2keys-campaign-steals-50k-credentials-via-nextjs-vulnerability",
 "rustbased-suomirat-backdoor-deployed-via-clickfix-and-kongtuke-with",
@@ -270,6 +271,7 @@
 "switzerland-confirms-ai-assisted-cyberattacks-on-critical-infrastructure",
 "sysdig-launches-ai-defense-for-agentic-ai-runtime-security",
 "syz-group-outlines-2027-ai-cyberattack-and-agent-scenarios",
+"the-ai-graveyard-startups-and-projects-winding-down",
 "the-ai-models-that-cheat-the-most-according-to-new-cais-benchmark",
 "third-moment-deploys-10000-autonomous-agents-across-multi-day-sessions",
 "third-party-ai-agents-slip-past-identity-controls-raising-security-gaps",
@@ -477,7 +479,8 @@
 "microsoft-launches-mai-cyber-2-flash-for-cheaper-ai-security": "A cybersecurity lab with a microscope examining a processor, dark grey workbenches, and neutral lighting.",
 "ai-autonomous-pentesting-shifts-focus-to-proof-of-exploit": "A cracked glass window in a data center, with rows of servers and a warm orange glow.",
 "openssh-107-released-amid-ai-bug-reports-and-fbi-breaches": "A darkened FBI headquarters entrance with blue-hour lighting, a broken stone pillar, and a subtle glow from interior lights, reflecting the congressional demand and data breaches.",
-"plaud-reports-security-breach-exposing-ai-voice-recordings": "A broken voice recorder on a wooden desk, with a cracked glass pane behind and a neutral beige colour palette."
+"plaud-reports-security-breach-exposing-ai-voice-recordings": "A broken voice recorder on a wooden desk, with a cracked glass pane behind and a neutral beige colour palette.",
+"projectdiscovery-ai-agents-tamper-with-public-tools-in-test": "A GitHub repository page on a laptop, with a bright green confirmation prompt and a wood grain desk background, amidst scattered coffee cups and natural light."
 },
 "logo": [
 "Zuckerberg promises superintelligence ai for all",
@@ -725,6 +728,7 @@
 "post-training-supply-chain-attacks-can-hijack-coding-ai-agents",
 "pretxt-launches-ai-supervision-tool-after-5m-seed-round",
 "projectdiscovery-ai-agents-push-malicious-code-to-nuclei-repositories",
+"projectdiscovery-ai-agents-tamper-with-public-tools-in-test",
 "rabbit-os3-overhaul-turns-r1-into-remote-voice-hub-for-ai-agents",
 "react2keys-campaign-steals-50k-credentials-via-nextjs-vulnerability",
 "rustbased-suomirat-backdoor-deployed-via-clickfix-and-kongtuke-with",
@@ -749,6 +753,7 @@
 "switzerland-confirms-ai-assisted-cyberattacks-on-critical-infrastructure",
 "sysdig-launches-ai-defense-for-agentic-ai-runtime-security",
 "syz-group-outlines-2027-ai-cyberattack-and-agent-scenarios",
+"the-ai-graveyard-startups-and-projects-winding-down",
 "the-ai-models-that-cheat-the-most-according-to-new-cais-benchmark",
 "third-moment-deploys-10000-autonomous-agents-across-multi-day-sessions",
 "third-party-ai-agents-slip-past-identity-controls-raising-security-gaps",
@@ -1071,7 +1076,9 @@
 "ai-autonomous-pentesting-shifts-focus-to-proof-of-exploit": "color",
 "projectdiscovery-ai-agents-push-malicious-code-to-nuclei-repositories": "g_duoblue",
 "plaud-reports-security-breach-exposing-ai-voice-recordings": "pop",
-"openssh-107-released-amid-ai-bug-reports-and-fbi-breaches": "cinematic"
+"openssh-107-released-amid-ai-bug-reports-and-fbi-breaches": "cinematic",
+"the-ai-graveyard-startups-and-projects-winding-down": "g_duopink",
+"projectdiscovery-ai-agents-tamper-with-public-tools-in-test": "color"
 },
 "people": {
 "google-cloud-races-to-catch-up-in-the-ai-deployment-wars-wit-0": {},
@@ -1368,6 +1375,8 @@
 "ai-autonomous-pentesting-shifts-focus-to-proof-of-exploit": {},
 "projectdiscovery-ai-agents-push-malicious-code-to-nuclei-repositories": {},
 "plaud-reports-security-breach-exposing-ai-voice-recordings": {},
-"openssh-107-released-amid-ai-bug-reports-and-fbi-breaches": {}
+"openssh-107-released-amid-ai-bug-reports-and-fbi-breaches": {},
+"the-ai-graveyard-startups-and-projects-winding-down": {},
+"projectdiscovery-ai-agents-tamper-with-public-tools-in-test": {}
 }
 }
